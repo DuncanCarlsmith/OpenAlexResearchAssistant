@@ -1,0 +1,10 @@
+[
+{"id": "W2030549094", "score": 5, "reason": "Directly interprets Chladni figures as normal modes and discusses how the excitation method shapes the resulting patterns.", "basis": "abstract"},
+{"id": "W1971619190", "score": 5, "reason": "Mathematically computes the intricate sand figures on circular plates, including Chladni's figures, with Bessel-function methods.", "basis": "abstract"},
+{"id": "W2064996227", "score": 4, "reason": "Derives Chladni patterns mathematically for triangular and polygonal plates and compares them with observed frequencies.", "basis": "abstract"},
+{"id": "W4395025855", "score": 5, "reason": "Title indicates a dedicated review of Chladni plates and patterns, which is the core subject of the topic.", "basis": "title_only"},
+{"id": "W3153419366", "score": 4, "reason": "Uses Chladni figures on plates to manipulate microparticles, a closely related application of the same pattern formation.", "basis": "abstract"},
+{"id": "W2979606235", "score": 3, "reason": "Applies a closed-loop controller to switch Chladni-plate modes and move particles along trajectories; relevant to the plate's patterns.", "basis": "abstract"},
+{"id": "W2897328311", "score": 3, "reason": "Experimentally obtains Chladni figures from vibrating plates as a means of identifying resonant modes of electronic enclosures.", "basis": "abstract"},
+{"id": "W2623050471", "score": 2, "reason": "Notes that table tennis paddle modes follow Chladni's patterns, but the focus is on acoustics of ball-paddle impact.", "basis": "abstract"}
+]

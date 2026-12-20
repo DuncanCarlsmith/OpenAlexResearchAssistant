@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<!-- steps.html: a short page shown in the viewer of index.html. Drafted by Claude for Duncan Carlsmith, 2026-12-20. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The steps of a run</title>
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<div class="page">
+<h1>The steps of a run</h1>
+<h2>Search</h2>
+<p>The function <code>openAlexSearch</code> sends a keyword search (words that the works must contain) and a semantic search (a sentence on the subject) to OpenAlex, and merges the two sets of records. It writes the records in six forms, among them BibTeX and RIS for a reference manager.</p>
+<h2>Screen</h2>
+<p>The function <code>openAlexAnalyze</code> sends the records to the model in groups of 8. The model returns a relevance score from 0 to 5 and a reason of one sentence for each record.</p>
+<h2>Extract</h2>
+<p>For each relevant record with an abstract, the model returns the system studied, the method, the main result, the limitations, and the quantities that the abstract states. For each quantity the model must quote the words of the abstract, and the function marks the quantity as verified if the quoted words are in the abstract.</p>
+<h2>Summarize</h2>
+<p>The model receives the relevant records with the highest scores, at most 40, and writes the summary with the identifiers of the records after each statement. The function replaces each identifier by a link to a reference, builds the reference list from the records, and writes the Markdown file and the HTML page.</p>
+<h2>Saved replies</h2>
+<p>Every reply of the model is kept in a file. A request whose reply is already saved is not sent again, so a repeated run needs no key and gives the same result.</p>
+</div>
+</body>
+</html>

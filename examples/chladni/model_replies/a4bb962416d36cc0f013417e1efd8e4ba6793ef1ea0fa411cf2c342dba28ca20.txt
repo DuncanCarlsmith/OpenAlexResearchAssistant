@@ -1,0 +1,10 @@
+[
+{"id": "W2887838326", "score": 2, "reason": "Vibration analysis of electronic packages; presents Chladni figures as experimental results but is not focused on sand or powder patterns.", "basis": "abstract"},
+{"id": "W1972821900", "score": 3, "reason": "Reviews Chladni's classical work and nodal patterns of vibrating plates and blades; relevant to nodal-line formation but not sand-specific.", "basis": "abstract"},
+{"id": "W783066902", "score": 4, "reason": "Addresses Chladni patterns on a plate under random excitation, with measured mean-square velocity distributions; directly on the pattern-formation topic.", "basis": "abstract"},
+{"id": "W2070274335", "score": 5, "reason": "Classic 1833 paper on figures formed by sand strewn on vibrating surfaces, summarising Chladni's work; central to the topic.", "basis": "abstract"},
+{"id": "W2860285676", "score": 4, "reason": "Studies modern point-driven Chladni figures and their resonant patterns on plates; closely related to Chladni figure formation, though not sand-based.", "basis": "abstract"},
+{"id": "W2075237466", "score": 3, "reason": "Experimental observations of nodal patterns on free elliptical plates that confirm Chladni's results; relevant plate-vibration background.", "basis": "abstract"},
+{"id": "W2744784845", "score": 3, "reason": "Controls object motion on a Chladni plate via acoustic excitation fields; relates particle behaviour on vibrating plates but focuses on manipulation.", "basis": "abstract"},
+{"id": "W2196486384", "score": 4, "reason": "Explains how modern Chladni figures form on driven thin plates, including nodal-line behaviour; directly addresses the formation mechanism.", "basis": "abstract"}
+]

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<!-- tests.html: a short page shown in the viewer of index.html. Drafted by Claude for Duncan Carlsmith, 2026-12-20. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tests and verification</title>
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<div class="page">
+<h1>Tests and verification</h1>
+<p>The package ships its tests and their results, so that a user can repeat them.</p>
+<pre>run('MATLAB/tests/runAllTests.m')        % in MATLAB: 60 tests
+python3 Python/tests/run_all_tests.py     # in a terminal: 62 tests</pre>
+<p>In three tests, a live search is sent to OpenAlex, and these tests are skipped without a network connection. No key is needed for a test, and no request is sent to a model. In one test, the whole Chladni example is repeated from its saved model replies, and the numbers of the example are compared with reference values.</p>
+<p>The MATLAB and the Python functions read the same parameter table and the same prompts, and the results of both are compared with the same reference files.</p>
+<p>The script <code>Python/tools/check_code.py</code> tests the code of both languages against the standards of the package: a header for every function, a comment before each step, no number written into the code outside the parameter table, and no absolute path.</p>
+</div>
+</body>
+</html>

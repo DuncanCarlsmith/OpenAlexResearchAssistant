@@ -1,0 +1,1 @@
+{"system_studied": "Chladni figures on vibrating metallic plates", "method": "Two different powders sprinkled on a plate attached to a mechanical driver driven by a signal generator, with figures also produced using a violin bow", "key_result": "Two-color Chladni figures in which nodes and antinodes display different colors", "limitations": null, "quantities": []}

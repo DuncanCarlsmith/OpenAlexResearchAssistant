@@ -1,0 +1,10 @@
+[
+{"id": "W2043163927", "score": 4, "reason": "Presents a finite element tool computing Chladni patterns on vibrating membranes and plates; models the figures but not the sand motion.", "basis": "abstract"},
+{"id": "W1991088292", "score": 3, "reason": "Title indicates Chladni patterns on vibrating surfaces under random vibration; relevant to plate figures, but abstract unavailable.", "basis": "title_only"},
+{"id": "W2066885807", "score": 4, "reason": "Describes classroom experiment using Chladni sand patterns on drumheads to show standing waves on membranes.", "basis": "abstract"},
+{"id": "W2073195995", "score": 5, "reason": "Directly describes producing Chladni figures on vibrating thin metal plates with sound excitation, the core experimental method.", "basis": "abstract"},
+{"id": "W3199487818", "score": 3, "reason": "Title suggests particles on vibrating plates forming inverse Chladni patterns; relevant mechanism, but abstract unavailable.", "basis": "title_only"},
+{"id": "W1967590261", "score": 1, "reason": "Title concerns ultrasound standing-wave sedimentation filters, which is tangential to plate-based Chladni figures; abstract unavailable.", "basis": "title_only"},
+{"id": "W4406402194", "score": 4, "reason": "Uses frequency-generated Chladni patterns on plates to move dust particles, closely tied to powder behaviour on vibrating plates.", "basis": "abstract"},
+{"id": "W3176107743", "score": 2, "reason": "Art-mathematics education study that mentions Chladni plates only as one of several theories used in its methodology.", "basis": "abstract"}
+]

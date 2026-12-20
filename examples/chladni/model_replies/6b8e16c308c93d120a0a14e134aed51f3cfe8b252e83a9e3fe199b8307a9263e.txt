@@ -1,0 +1,1 @@
+{"system_studied": "Vibrating structures, including membranes and plates, analyzed by modal analysis", "method": "Historical review and description of apparatus used for modal analysis, including Chladni powder-pattern methods", "key_result": null, "limitations": null, "quantities": []}

@@ -1,0 +1,4 @@
+Cite works only by the id values present in the records.
+If has_abstract is false, do not infer findings; say the abstract is unavailable.
+Citation counts change over time; treat them as of generated_at_utc.
+Do not create bibliographic details that are not in a record.

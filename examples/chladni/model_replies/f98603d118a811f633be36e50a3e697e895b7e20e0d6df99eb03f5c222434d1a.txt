@@ -1,0 +1,8 @@
+[
+{"id": "W2012899741", "score": 4, "reason": "Demonstrates standard two-dimensional Chladni patterns on a square plate and compares them with finite element mode calculations.", "basis": "abstract"},
+{"id": "W2062891762", "score": 4, "reason": "Collection focused on Chladni plates and standing waves, likely covering the sand-pattern demonstration, though only the title is available.", "basis": "title_only"},
+{"id": "W2591113772", "score": 3, "reason": "Theoretical study of Chladni figures on a floating circular plate; relevant to the figures but does not address sand or powder.", "basis": "abstract"},
+{"id": "W2029934121", "score": 4, "reason": "Experimentally studies particle clusters migrating to nodal points on a flexurally vibrating plate, the mechanism behind Chladni effect.", "basis": "abstract"},
+{"id": "W2082591715", "score": 5, "reason": "Explicitly describes sand accumulating at nodal lines to form Chladni patterns, alongside finite element analysis of plate modes.", "basis": "abstract"},
+{"id": "W2064949852", "score": 4, "reason": "Reviews the history of powder-based Chladni patterns and the apparatus used to display plate modes.", "basis": "abstract"}
+]

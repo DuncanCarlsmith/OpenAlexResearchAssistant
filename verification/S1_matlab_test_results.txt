@@ -1,0 +1,27 @@
+OpenAlexResearchAssistant MATLAB test results
+Date: 2026-12-19 15:26
+Version: 26.2.0.3386108 (R2026b)
+Tests run: 21
+Failures: 0
+
+table has eight columns and unique paths ... ok 
+defaults have the table values ... ok 
+defaults are valid ... ok 
+value outside range is rejected ... ok 
+text in place of number is rejected ... ok 
+unknown option is rejected ... ok 
+unknown and missing parameters are rejected ... ok 
+defaults agree with the shared reference ... ok 
+paging collects all records ... ok 
+record fields ... ok 
+max results truncates ... ok 
+filter ... ok 
+author search resolves the name ... ok 
+metrics agree with hand calculation ... ok 
+topic search has no indices ... ok 
+snowball adds references and citing works ... ok 
+request is repeated after status 429 ... ok 
+refused request and key removal ... ok 
+select list is dropped after status 400 ... ok 
+input errors ... ok 
+export files agree with the reference ... ok 

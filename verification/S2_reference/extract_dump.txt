@@ -1,0 +1,11 @@
+W1.system_studied=vibrating plates
+W1.key_result=loops are great
+W1.quantity=structure|loops|true
+W1.quantity=frequency|7|false
+W2.extract=none
+W3.system_studied=vibrating plates
+W3.key_result=loops are great
+W3.quantity=structure|loops|false
+W3.quantity=frequency|7|false
+W4.extract=none
+W5.extract=none

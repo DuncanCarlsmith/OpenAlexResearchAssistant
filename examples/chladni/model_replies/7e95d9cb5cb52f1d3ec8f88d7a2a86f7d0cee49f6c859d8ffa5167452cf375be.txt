@@ -1,0 +1,3 @@
+```json
+{"system_studied": "Single particles and granular materials manipulated on a vibrating plate that forms Chladni patterns", "method": "A vibration tweezer built from programmable two-frequency driving of Chladni patterns, with tweezer positions set by solving the vibration inverse problem", "key_result": "The vibration tweezer traps different materials at vibration nodes, moves them to arbitrary programmed positions, produces controllable particle trajectories (\"PKU\" manipulation) by switching tweezer positions, and manipulates granular assemblages through collection, motion, and rotation", "limitations": null, "quantities": []}
+```

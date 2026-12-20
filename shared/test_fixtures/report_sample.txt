@@ -1,0 +1,47 @@
+# Sample report & <tags>
+
+A paragraph with **bold text**, *italic text*, `code <b>` and a [link](https://example.org/a?b=1&c=2).
+The second line of the paragraph has an escaped \*star\*, a raw <b>tag</b>, 2 * 3 * 4, and a "quote".
+
+> First line of a note.
+> Second line with a [page link](#ref-1).
+
+## Lists ##
+
+- First item
+  continued on a second line
+- Second item with <https://example.org/x>
+  - Nested item one
+  - Nested item two
+    1. Numbered below
+- Third item
+
+1. One
+2) Two
+
+* Star list after a numbered list
+	- Item after a tab
+
+### Table and code
+
+| Name | Value |
+|:-----|------:|
+| a & b | 1 |
+| `c` | [d](<https://example.org/d e>) |
+
+After the table, a `code` span and then **bold after** and *italic after*.
+
+```
+x = 1 < 2;
+# not a heading
+```
+
+---
+
+A [mail](mailto:a@example.org), a [script](javascript:void) and a [relative](other.html) link.
+
+####### Seven marks are not a heading
+
+- <a id="ref-1"></a>Author, A. (2020). Title\_with underscore. [https://doi.org/10.1/x\_y](<https://doi.org/10.1/x_y>)
+```
+open code

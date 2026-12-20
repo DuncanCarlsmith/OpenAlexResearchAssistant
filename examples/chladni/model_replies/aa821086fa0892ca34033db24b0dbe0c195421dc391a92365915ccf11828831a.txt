@@ -1,0 +1,12 @@
+```json
+[
+  {"id": "W3092582892", "score": 5, "reason": "Foundational 1837 paper on sand figures on vibrating plates, classifying Chladni figures and their superposition; central to topic.", "basis": "abstract"},
+  {"id": "W3124346237", "score": 5, "reason": "Thesis on forming Chladni figures on plates with sand, combining experiment and MATLAB simulation; directly on topic.", "basis": "abstract"},
+  {"id": "W1576958132", "score": 4, "reason": "Title indicates standing waves and Chladni figures on a square plate; likely directly relevant, though content is unverified.", "basis": "title_only"},
+  {"id": "W169727327", "score": 4, "reason": "Models Chladni figures via nodal lines and validates them experimentally on a drum; relevant, though sand is not explicitly mentioned.", "basis": "abstract"},
+  {"id": "W4200337291", "score": 4, "reason": "Analytical model for flat Chladni figures on a rectangular plate; relevant to pattern formation, with no explicit mention of sand or powder.", "basis": "abstract"},
+  {"id": "W2079561515", "score": 4, "reason": "Sand on vibrating quartz plates gathers at nodal lines forming Chladni-like figures; relevant, though the focus is magnetostrictive driving.", "basis": "abstract"},
+  {"id": "W3198138202", "score": 5, "reason": "Uses sand and two different powders to show nodes and antinodes in Chladni figures; directly addresses powder patterns on plates.", "basis": "abstract"},
+  {"id": "W1997580029", "score": 4, "reason": "Title indicates higher vibration modes of Chladni plates; likely on topic, though content is unverified.", "basis": "title_only"}
+]
+```

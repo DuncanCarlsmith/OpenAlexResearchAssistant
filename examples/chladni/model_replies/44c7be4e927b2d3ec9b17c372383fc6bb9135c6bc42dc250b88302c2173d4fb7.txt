@@ -1,0 +1,3 @@
+```json
+{"system_studied": "Rectangular orthotropic wooden plates", "method": "Non-destructive inverse parameter estimation: least-squares fit to measured eigenfrequencies and identified mode shapes (Chladni patterns), with an error function linear in the elastic constants solved via matrix inversion", "key_result": "The method works with any choice of boundary conditions and yields new sets of modes and combined mode shapes in which the elastic constants are completely uncoupled; reliability is shown on numerical benchmarks and experimental cases relevant to acoustics and musical acoustics", "limitations": null, "quantities": [{"name": "plate material", "value": "wooden", "unit": null, "quote": "rectangular wooden plates"}]}
+```

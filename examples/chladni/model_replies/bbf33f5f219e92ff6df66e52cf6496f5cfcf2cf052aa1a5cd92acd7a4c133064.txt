@@ -1,0 +1,10 @@
+[
+{"id": "W2102120412", "score": 5, "reason": "Original 1831 study of sand and grains forming Chladni nodal figures, plus light shavings collecting at antinodes; directly central to the topic.", "basis": "abstract"},
+{"id": "W2090729105", "score": 4, "reason": "Explains why fine powder gathers at maximum vibration rather than nodes, via air currents over a Chladni plate; strongly relevant to powder behaviour.", "basis": "abstract"},
+{"id": "W2513276422", "score": 3, "reason": "Studies out-of-nodal-line motion of objects on Chladni plates and their controlled manipulation; relevant to particle motion but focused on control rather than figure formation.", "basis": "abstract"},
+{"id": "W1971924642", "score": 3, "reason": "Covers the frequency-mode relationship of Chladni patterns on circular plates and a brief history of the patterns; useful context but not about particle motion.", "basis": "abstract"},
+{"id": "W3092380093", "score": 5, "reason": "1837 abstract of the same Faraday-era work on sand, lycopodium and powders forming figures via air currents; central to the topic.", "basis": "abstract"},
+{"id": "W2346638558", "score": 4, "reason": "Shows microbead Chladni patterns in liquid, with streaming driving particles to antinodes; closely related to powder pattern formation, though in liquid.", "basis": "abstract"},
+{"id": "W1999914305", "score": 3, "reason": "Reconstructs experimental Chladni nodal patterns and resonant wave numbers for thin plates; relevant to the pattern physics but not particle behaviour.", "basis": "abstract"},
+{"id": "W2592858665", "score": 4, "reason": "Examines inverse Chladni patterns where microparticles collect at antinodes in water, attributing it to radiation and streaming forces; closely related to the topic.", "basis": "abstract"}
+]

@@ -1,0 +1,10 @@
+[
+{"id": "W2955491809", "score": 5, "reason": "Directly explains how sand forms Chladni patterns at nodes of standing waves on plates, with a mathematical model.", "basis": "abstract"},
+{"id": "W2320251576", "score": 3, "reason": "Title indicates a demonstration of vibrations in Chladni plates; likely relevant but content is unverified.", "basis": "title_only"},
+{"id": "W125477338", "score": 1, "reason": "Title suggests general sound problems; no evidence it addresses Chladni figures or sand.", "basis": "title_only"},
+{"id": "W1977505595", "score": 5, "reason": "Contrasts sand forming Chladni figures at nodal lines with fine powder gathering at antinodes.", "basis": "abstract"},
+{"id": "W3007687072", "score": 5, "reason": "Abstract describes sand settling at nodes of standing waves forming Chladni patterns on plates.", "basis": "abstract"},
+{"id": "W2367062779", "score": 4, "reason": "Studies Chladni figures and standing-wave nodes on square plates, experimentally and theoretically.", "basis": "abstract"},
+{"id": "W2044342904", "score": 4, "reason": "Observes Chladni figures on vibrating rectangular plates to locate supports; sand not explicitly mentioned.", "basis": "abstract"},
+{"id": "W2066404942", "score": 3, "reason": "Title indicates symmetry analysis of Chladni plate patterns; relevant but abstract unavailable.", "basis": "title_only"}
+]

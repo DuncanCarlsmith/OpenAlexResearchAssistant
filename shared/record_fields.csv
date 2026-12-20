@@ -1,0 +1,24 @@
+name,inCsv,description
+id,true,"Short OpenAlex work ID, for example W2741809807. Use this key when citing."
+doi,true,DOI without the https://doi.org/ prefix. Empty if unknown.
+title,true,Title of the work.
+authors,true,Author display names in byline order.
+year,true,Publication year. Zero if unknown.
+venue,true,"Journal, repository or book name. Empty if unknown."
+type,true,"OpenAlex work type, for example article, preprint, book, book-chapter or dissertation."
+citations,true,Citation count according to OpenAlex at retrieval time.
+volume,true,Volume.
+issue,true,Issue.
+first_page,true,First page.
+last_page,true,Last page.
+abstract,true,Abstract text rebuilt from the inverted index of OpenAlex. Empty if none is available.
+has_abstract,false,True if the abstract is not empty. Do not infer content when false.
+topic,true,Name of the OpenAlex primary topic.
+keywords,true,OpenAlex keywords.
+language,true,ISO language code if known.
+is_retracted,true,True if OpenAlex marks the work as retracted.
+oa_url,true,Best open-access PDF or landing-page address. Empty if none.
+referenced_works,false,Short IDs of the works that this work cites.
+related_works,false,Short IDs of the works that OpenAlex lists as related.
+origin,true,"How the record entered the set: search (keyword search), semantic, search semantic (found by both), snowball_refs or snowball_cites."
+cited_by_set,false,"For a record added by reference snowballing, the number of records of the search that cite it. Zero otherwise."

@@ -1,0 +1,7 @@
+Title: {{title}}
+Abstract: {{abstract}}
+
+Extract the following from the abstract only. Use null when not stated.
+Return ONLY a JSON object:
+{"system_studied": str|null, "method": str|null, "key_result": str|null, "limitations": str|null, "quantities": [{"name": str, "value": str, "unit": str|null, "quote": "exact words copied from the abstract that contain the value"}]}
+{{hint}}

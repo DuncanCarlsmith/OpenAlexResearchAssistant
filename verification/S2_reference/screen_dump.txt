@@ -1,0 +1,15 @@
+W1.score=4
+W1.reason=Directly about the topic.
+W1.basis=abstract
+W2.score=2
+W2.reason=Background only.
+W2.basis=title_only
+W3.score=5
+W3.reason=Central to the topic.
+W3.basis=abstract
+W4.score=null
+W4.reason=Score outside the scale.
+W4.basis=abstract
+W5.score=null
+W5.reason=no answer returned for this record
+W5.basis=title_only

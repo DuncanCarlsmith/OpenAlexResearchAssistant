@@ -1,0 +1,10 @@
+[
+{"id": "W2887613283", "score": 3, "reason": "Describes a classroom Chladni-plate experiment with sand forming nodal patterns, though it is mainly a general sound-vibration overview.", "basis": "abstract"},
+{"id": "W2091380726", "score": 3, "reason": "Particle accumulation in standing waves, with an explicit analogy to Chladni's sand-on-plate patterns; the core subject is flow, not plates.", "basis": "abstract"},
+{"id": "W2153543056", "score": 5, "reason": "Directly studies light particles on a resonating plate forming inverse Chladni patterns, explaining the air-driven mechanism behind particle motion.", "basis": "abstract"},
+{"id": "W3027463583", "score": 1, "reason": "Concerns vibration modes of violin plates, which may relate to Chladni modes, but no abstract confirms any sand or powder work.", "basis": "title_only"},
+{"id": "W3002118009", "score": 3, "reason": "Uses a Chladni plate as the testbed for controlling particle manipulation, but focuses on reinforcement-learning control rather than pattern formation mechanics.", "basis": "abstract"},
+{"id": "W3015390922", "score": 4, "reason": "Programmed two-frequency Chladni patterns trap and move granular materials to nodes, closely tied to how particles collect on vibrating plates.", "basis": "abstract"},
+{"id": "W3092504061", "score": 5, "reason": "Discusses Savart's and Faraday's observations that fine powder gathers at antinodes while sand collects at nodes in Chladni figures, via air currents.", "basis": "abstract"},
+{"id": "W3095197243", "score": 3, "reason": "Forms Chladni-like patterns of microparticles with standing bulk acoustic waves in fluid channels, not sand on plates, though it extends the concept.", "basis": "abstract"}
+]

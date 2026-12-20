@@ -1,0 +1,7 @@
+OpenAlexResearchAssistant code checks
+standards check (K21): 0 violation(s)
+parameter check (B16): 0 violation(s)
+path check (K28): 0 violation(s)
+notes: 2
+matlab: 40 of 40 table rows are read by no function yet
+python: 40 of 40 table rows are read by no function yet

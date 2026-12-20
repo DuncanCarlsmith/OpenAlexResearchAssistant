@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="OpenAlexResearchAssistant 0.3.0">
+<title>Sample report &amp; &lt;tags&gt;</title>
+<style>
+/* Style of the HTML reports written by openAlexReport. */
+body { font-family: Georgia, "Times New Roman", serif; line-height: 1.5; color: #1a1a1a; background: #ffffff; margin: 0; }
+main { max-width: 46em; margin: 0 auto; padding: 2em 1.5em 4em 1.5em; }
+h1, h2, h3, h4, h5, h6 { font-family: Helvetica, Arial, sans-serif; line-height: 1.25; margin: 1.6em 0 0.5em 0; }
+h1 { font-size: 1.7em; margin-top: 0.6em; }
+h2 { font-size: 1.3em; border-bottom: 1px solid #cccccc; padding-bottom: 0.2em; }
+h3 { font-size: 1.1em; }
+p, li { font-size: 1em; }
+li { margin: 0.3em 0; }
+a { color: #0b5394; }
+blockquote { margin: 1em 0; padding: 0.6em 1em; background: #f3f3f3; border-left: 4px solid #999999; font-family: Helvetica, Arial, sans-serif; font-size: 0.85em; }
+blockquote p { margin: 0; }
+code { font-family: Menlo, Consolas, monospace; font-size: 0.9em; background: #f3f3f3; padding: 0 0.2em; }
+pre { background: #f3f3f3; padding: 0.8em 1em; overflow-x: auto; }
+pre code { padding: 0; }
+table { border-collapse: collapse; margin: 1em 0; }
+th, td { border: 1px solid #cccccc; padding: 0.3em 0.6em; text-align: left; vertical-align: top; }
+th { background: #f3f3f3; font-family: Helvetica, Arial, sans-serif; }
+hr { border: 0; border-top: 1px solid #cccccc; margin: 2em 0; }
+@media print { main { max-width: none; padding: 0; } a { color: #000000; } }
+</style>
+</head>
+<body>
+<main>
+<h1>Sample report &amp; &lt;tags&gt;</h1>
+<p>A paragraph with <strong>bold text</strong>, <em>italic text</em>, <code>code &lt;b&gt;</code> and a <a href="https://example.org/a?b=1&amp;c=2">link</a>.
+The second line of the paragraph has an escaped *star*, a raw &lt;b&gt;tag&lt;/b&gt;, 2 * 3 * 4, and a &quot;quote&quot;.</p>
+<blockquote>
+<p>First line of a note.<br>
+Second line with a <a href="#ref-1">page link</a>.</p>
+</blockquote>
+<h2>Lists</h2>
+<ul>
+<li>First item continued on a second line</li>
+<li>Second item with <a href="https://example.org/x">https://example.org/x</a>
+<ul>
+<li>Nested item one</li>
+<li>Nested item two
+<ol>
+<li>Numbered below</li>
+</ol>
+</li>
+</ul>
+</li>
+<li>Third item</li>
+</ul>
+<ol>
+<li>One</li>
+<li>Two</li>
+</ol>
+<ul>
+<li>Star list after a numbered list
+<ul>
+<li>Item after a tab</li>
+</ul>
+</li>
+</ul>
+<h3>Table and code</h3>
+<table>
+<thead><tr><th>Name</th><th>Value</th></tr></thead>
+<tbody>
+<tr><td>a &amp; b</td><td>1</td></tr>
+<tr><td><code>c</code></td><td><a href="https://example.org/d%20e">d</a></td></tr>
+</tbody>
+</table>
+<p>After the table, a <code>code</code> span and then <strong>bold after</strong> and <em>italic after</em>.</p>
+<pre><code>x = 1 &lt; 2;
+# not a heading</code></pre>
+<hr>
+<p>A <a href="mailto:a@example.org">mail</a>, a script and a relative link.</p>
+<p>####### Seven marks are not a heading</p>
+<ul>
+<li><a id="ref-1"></a>Author, A. (2020). Title_with underscore. <a href="https://doi.org/10.1/x_y">https://doi.org/10.1/x_y</a></li>
+</ul>
+<pre><code>open code
+</code></pre>
+</main>
+</body>
+</html>

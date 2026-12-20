@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<!-- keys.html: a short page shown in the viewer of index.html. Drafted by Claude for Duncan Carlsmith, 2026-12-20. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accounts and keys</title>
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<div class="page">
+<h1>Accounts and keys</h1>
+<p>A replay of the shipped example needs no account. A new search with a model needs a key for the model. A key for OpenAlex is optional.</p>
+<h2>OpenAlex</h2>
+<p>OpenAlex accepts a search without a key. A free key raises the limits. The account is created at <a href="https://openalex.org/signup" target="_blank" rel="noopener">openalex.org/signup</a>, and the key is on the page <a href="https://openalex.org/settings/api-key" target="_blank" rel="noopener">openalex.org/settings/api-key</a>, as described on the <a href="https://help.openalex.org/api/authentication/" target="_blank" rel="noopener">OpenAlex authentication page</a>.</p>
+<h2>The model</h2>
+<p>For a model of Anthropic, the key is created in the Claude Console, as described in <a href="https://platform.claude.com/docs/en/get-api-key" target="_blank" rel="noopener">Get your Claude API key</a>. The requests are paid from usage credits of that account.</p>
+<h2>Where a key is kept</h2>
+<p>The functions look for a key first in an environment variable (<code>ANTHROPIC_API_KEY</code>, <code>OPENALEX_API_KEY</code>, <code>OPENAI_API_KEY</code>) and then in a key file with the name of the variable and the ending <code>.txt</code>, in a folder <code>keys</code> next to the project folder, not inside it. A key is therefore never part of the package. The functions report which keys they found, and never show a key.</p>
+</div>
+</body>
+</html>

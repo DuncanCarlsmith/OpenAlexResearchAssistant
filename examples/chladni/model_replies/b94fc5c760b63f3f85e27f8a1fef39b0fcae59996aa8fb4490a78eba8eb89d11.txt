@@ -1,0 +1,3 @@
+```json
+{"system_studied": "Chladni plate (from title only; the record contains no abstract text)", "method": null, "key_result": null, "limitations": null, "quantities": []}
+```

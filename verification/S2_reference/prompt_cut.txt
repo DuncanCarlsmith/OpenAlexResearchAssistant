@@ -1,0 +1,11 @@
+Topic: how sand collects at nodal lines
+
+Write a structured literature overview in Markdown: a short summary, then themed sections, then open questions or gaps visible in these records. Support every factual claim with one or more bracketed ids exactly as given, like [W123]. Cite only ids listed below. Do not add any reference list; one will be attached. Do not state anything not supported by the provided text. Do not use bold or italic text.
+
+Records:
+
+[W30] A record with a long abstract (Ada Lovelace, Niels Henrik Bohr, 2019, Optics Letters; 120 citations)
+Sand on a vibrating plate moves away from the regions of large amplitude and collects along the [abstract cut by the program at 100 characters]
+
+[W31] A record with one long word (Ada Lovelace, Niels Henrik Bohr, 2019, Optics Letters; 120 citations)
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx [abstract cut by the program at 100 characters]

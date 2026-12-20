@@ -1,0 +1,12 @@
+```json
+[
+  {"id": "W2022798772", "score": 5, "reason": "Examines Chladni's original figures on circular plates and how nodal patterns form from combined vibrational modes.", "basis": "abstract"},
+  {"id": "W4297374198", "score": 3, "reason": "Applies the Chladni plate approach to modal analysis of plates with mass stiffeners; the title indicates relevance but the abstract is unavailable.", "basis": "title_only"},
+  {"id": "W2069204859", "score": 5, "reason": "Title directly addresses Chladni plates, the core subject; no abstract is available to confirm the content.", "basis": "title_only"},
+  {"id": "W2952367075", "score": 2, "reason": "Uses Chladni patterns only as a validation tool for modal shapes of a viola da gamba; sand-figure formation is not the focus.", "basis": "abstract"},
+  {"id": "W2335989238", "score": 5, "reason": "Models how scattered particles move to form Chladni figures under resonant harmonic forcing, directly addressing the topic.", "basis": "abstract"},
+  {"id": "W2044997691", "score": 4, "reason": "Explains experimental resonant patterns, including Chladni figures from vibrating plates, using eigenmode expansion; strongly related to the topic.", "basis": "abstract"},
+  {"id": "W4237104364", "score": 0, "reason": "Title concerns the Leidenfrost phenomenon, which is unrelated to Chladni figures or vibrating plates.", "basis": "title_only"},
+  {"id": "W4392611951", "score": 3, "reason": "Estimates plate elastic constants by fitting measured mode shapes identified from Chladni patterns; Chladni patterns are a method component, not the main topic.", "basis": "abstract"}
+]
+```

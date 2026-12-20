@@ -1,0 +1,62 @@
+Topic of interest: how sand collects at nodal lines
+
+Score each record for relevance to the topic: 0 = unrelated, 1 = tangential, 2 = background, 3 = relevant, 4 = highly relevant, 5 = central.
+Return ONLY a JSON array with one object per record, in order: [{"id": "...", "score": 0-5, "reason": "at most 25 words", "basis": "abstract" or "title_only"}]
+
+id: W1
+title: Quantum frequency conversion of Rb photons & telecom light
+year: 2019
+venue: Optics Letters
+abstract: Sagnac loops are-great "quoted" {brace} loops x A&B
+
+id: W2
+title: A preprint with no venue
+year: 2021
+venue: 
+abstract: [NO ABSTRACT AVAILABLE]
+
+id: W3
+title: Another paper by the same first author
+year: 2019
+venue: Phys. Rev. A
+abstract: Hello world
+
+id: W4
+title: Plate modes after Schrödinger.
+year: 1998
+venue: Handbook of Optics
+abstract: Modes of plates
+
+id: W5
+title: On vibrating plates
+year: n.d.
+venue: 
+abstract: [NO ABSTRACT AVAILABLE]
+=====
+Title: Quantum frequency conversion of Rb photons & telecom light
+Abstract: Sagnac loops are-great "quoted" {brace} loops x A&B
+
+Extract the following from the abstract only. Use null when not stated.
+Return ONLY a JSON object:
+{"system_studied": str|null, "method": str|null, "key_result": str|null, "limitations": str|null, "quantities": [{"name": str, "value": str, "unit": str|null, "quote": "exact words copied from the abstract that contain the value"}]}
+Quantities of particular interest: plate size
+=====
+Title: Another paper by the same first author
+Abstract: Hello world
+
+Extract the following from the abstract only. Use null when not stated.
+Return ONLY a JSON object:
+{"system_studied": str|null, "method": str|null, "key_result": str|null, "limitations": str|null, "quantities": [{"name": str, "value": str, "unit": str|null, "quote": "exact words copied from the abstract that contain the value"}]}
+Quantities of particular interest: plate size
+=====
+Topic: how sand collects at nodal lines
+
+Write a structured literature overview in Markdown: a short summary, then themed sections, then open questions or gaps visible in these records. Support every factual claim with one or more bracketed ids exactly as given, like [W123]. Cite only ids listed below. Do not add any reference list; one will be attached. Do not state anything not supported by the provided text. Do not use bold or italic text.
+
+Records:
+
+[W3] Another paper by the same first author (Ada Lovelace, 2019, Phys. Rev. A; 3 citations)
+Hello world
+
+[W1] Quantum frequency conversion of Rb photons & telecom light (Ada Lovelace, Niels Henrik Bohr, 2019, Optics Letters; 120 citations)
+Sagnac loops are-great "quoted" {brace} loops x A&B

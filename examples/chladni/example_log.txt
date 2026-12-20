@@ -1,0 +1,124 @@
+Step 1 of 4. Search OpenAlex for "Chladni plate".
+  page 1: 100 works so far
+OpenAlexResearchAssistant: keyword search "Chladni plate": 327 matching works, 100 retrieved, 100 new.
+  page 1: 50 works so far
+OpenAlexResearchAssistant: semantic search: 50 retrieved, 42 new.
+OpenAlexResearchAssistant: 142 records in the set.
+Wrote examples/chladni/chladni.jsonl .bib .ris .csv _refs.txt .manifest.json
+Step 2 of 4. Screen 142 records.
+  screened 8/142
+  screened 16/142
+  screened 24/142
+  screened 32/142
+  screened 40/142
+  screened 48/142
+  screened 56/142
+  screened 64/142
+  screened 72/142
+  screened 80/142
+  screened 88/142
+  screened 96/142
+  screened 104/142
+  screened 112/142
+  screened 120/142
+  screened 128/142
+  screened 136/142
+  screened 142/142
+Wrote examples/chladni/chladni.screen.jsonl (18 model requests)
+Step 3 of 4. Extract the content of the relevant abstracts.
+  extracted 1/91
+  extracted 2/91
+  extracted 3/91
+  extracted 4/91
+  extracted 5/91
+  extracted 6/91
+  extracted 7/91
+  extracted 8/91
+  extracted 9/91
+  extracted 10/91
+  extracted 11/91
+  extracted 12/91
+  extracted 13/91
+  extracted 14/91
+  extracted 15/91
+  extracted 16/91
+  extracted 17/91
+  extracted 18/91
+  extracted 19/91
+  extracted 20/91
+  extracted 21/91
+  extracted 22/91
+  extracted 23/91
+  extracted 24/91
+  extracted 25/91
+  extracted 26/91
+  extracted 27/91
+  extracted 28/91
+  extracted 29/91
+  extracted 30/91
+  extracted 31/91
+  extracted 32/91
+  extracted 33/91
+  extracted 34/91
+  extracted 35/91
+  extracted 36/91
+  extracted 37/91
+  extracted 38/91
+  extracted 39/91
+  extracted 40/91
+  extracted 41/91
+  extracted 42/91
+  extracted 43/91
+  extracted 44/91
+  extracted 45/91
+  extracted 46/91
+  extracted 47/91
+  extracted 48/91
+  extracted 49/91
+  extracted 50/91
+  extracted 51/91
+  extracted 52/91
+  extracted 53/91
+  extracted 54/91
+  extracted 55/91
+  extracted 56/91
+  extracted 57/91
+  extracted 58/91
+  extracted 59/91
+  extracted 60/91
+  extracted 61/91
+  extracted 62/91
+  extracted 63/91
+  extracted 64/91
+  extracted 65/91
+  extracted 66/91
+  extracted 67/91
+  extracted 68/91
+  extracted 69/91
+  extracted 70/91
+  extracted 71/91
+  extracted 72/91
+  extracted 73/91
+  extracted 74/91
+  extracted 75/91
+  extracted 76/91
+  extracted 77/91
+  extracted 78/91
+  extracted 79/91
+  extracted 80/91
+  extracted 81/91
+  extracted 82/91
+  extracted 83/91
+  extracted 84/91
+  extracted 85/91
+  extracted 86/91
+  extracted 87/91
+  extracted 88/91
+  extracted 89/91
+  extracted 90/91
+  extracted 91/91
+Wrote examples/chladni/chladni.screen.extract.jsonl (91 model requests)
+Step 4 of 4. Write the overview.
+Wrote examples/chladni/chladni.screen.extract.synthesize.html
+Wrote examples/chladni/chladni.screen.extract.synthesize.md (1 model requests)
+Done. Open examples/chladni/chladni.screen.extract.synthesize.html in a browser.

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<!-- start_matlab.html: a short page shown in the viewer of index.html. Drafted by Claude for Duncan Carlsmith, 2026-12-20. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get started in MATLAB</title>
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<div class="page">
+<h1>Get started in MATLAB</h1>
+<p>The package needs MATLAB R2025a or later for the Live Script in its plain-text form. No toolbox is needed.</p>
+<h2>The example, without an account</h2>
+<p>Open <code>MATLAB/OpenAlexResearchAssistant.m</code> in the Live Editor and run it. The script reads the 142 records and the 110 saved model replies of the Chladni example, sends no request, and opens the summary page in the web browser.</p>
+<h2>A search of one's own</h2>
+<p>In the section Set parameters, set <code>runLive</code> to true, and set <code>searchText</code>, <code>topic</code>, and <code>hint</code> for the subject. The Background of the Live Script has the steps and the other settings, among them the provider and the name of the model.</p>
+<h2>The functions</h2>
+<pre>addpath('MATLAB/code')
+out = openAlexSearch('Chladni plate', 'Mode', 'both', ...
+    'SemanticQuery', 'how sand and powder form Chladni figures on vibrating plates', ...
+    'Export', 'chladni');
+s = openAlexAnalyze('chladni.jsonl', 'Task', 'screen', 'Topic', 'how sand and powder form Chladni figures on vibrating plates');
+e = openAlexAnalyze(s.file, 'Task', 'extract', 'Hint', 'plate material, plate size, frequency');
+d = openAlexAnalyze(e.file, 'Task', 'synthesize', 'Topic', 'how sand and powder form Chladni figures on vibrating plates');
+web(d.html, '-browser')</pre>
+</div>
+</body>
+</html>

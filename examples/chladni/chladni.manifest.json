@@ -1,0 +1,62 @@
+{
+  "tool": "OpenAlexResearchAssistant 0.3.0 (MATLAB)",
+  "generated_at_utc": "2026-12-20T02:04:50Z",
+  "source": "OpenAlex (https://openalex.org), data licensed CC0",
+  "search": {
+    "query": "Chladni plate",
+    "queries": [
+      "Chladni plate"
+    ],
+    "mode": "both",
+    "fields": "title_abstract_keywords",
+    "semantic_query": "how sand and powder form Chladni figures on vibrating plates",
+    "filter": "",
+    "sort": "cited_by_count:desc",
+    "max_results": 100,
+    "snowball": "none",
+    "author": [],
+    "total_matching": 327
+  },
+  "record_count": 142,
+  "records_with_abstract": 108,
+  "metrics_note": "Metrics describe only the retrieved records, not the full record of an author.",
+  "metrics": {
+    "papers": 142,
+    "citations": 4358,
+    "cites_per_paper": 30.690140845070424,
+    "cites_per_year": 22.23469387755102,
+    "scope": "topic"
+  },
+  "files_note": "The .jsonl file has one JSON record per line with the fields below.",
+  "fields": {
+    "id": "Short OpenAlex work ID, for example W2741809807. Use this key when citing.",
+    "doi": "DOI without the https://doi.org/ prefix. Empty if unknown.",
+    "title": "Title of the work.",
+    "authors": "Author display names in byline order.",
+    "year": "Publication year. Zero if unknown.",
+    "venue": "Journal, repository or book name. Empty if unknown.",
+    "type": "OpenAlex work type, for example article, preprint, book, book-chapter or dissertation.",
+    "citations": "Citation count according to OpenAlex at retrieval time.",
+    "volume": "Volume.",
+    "issue": "Issue.",
+    "first_page": "First page.",
+    "last_page": "Last page.",
+    "abstract": "Abstract text rebuilt from the inverted index of OpenAlex. Empty if none is available.",
+    "has_abstract": "True if the abstract is not empty. Do not infer content when false.",
+    "topic": "Name of the OpenAlex primary topic.",
+    "keywords": "OpenAlex keywords.",
+    "language": "ISO language code if known.",
+    "is_retracted": "True if OpenAlex marks the work as retracted.",
+    "oa_url": "Best open-access PDF or landing-page address. Empty if none.",
+    "referenced_works": "Short IDs of the works that this work cites.",
+    "related_works": "Short IDs of the works that OpenAlex lists as related.",
+    "origin": "How the record entered the set: search (keyword search), semantic, search semantic (found by both), snowball_refs or snowball_cites.",
+    "cited_by_set": "For a record added by reference snowballing, the number of records of the search that cite it. Zero otherwise."
+  },
+  "guidance_for_models": [
+    "Cite works only by the id values present in the records.",
+    "If has_abstract is false, do not infer findings; say the abstract is unavailable.",
+    "Citation counts change over time; treat them as of generated_at_utc.",
+    "Do not create bibliographic details that are not in a record."
+  ]
+}

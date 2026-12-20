@@ -1,0 +1,14 @@
+OpenAlexResearchAssistant MATLAB test results
+Date: 2026-12-19 15:08
+Version: 26.2.0.3386108 (R2026b)
+Tests run: 8
+Failures: 0
+
+table has eight columns and unique paths ... ok 
+defaults have the table values ... ok 
+defaults are valid ... ok 
+value outside range is rejected ... ok 
+text in place of number is rejected ... ok 
+unknown option is rejected ... ok 
+unknown and missing parameters are rejected ... ok 
+defaults agree with the shared reference ... ok 

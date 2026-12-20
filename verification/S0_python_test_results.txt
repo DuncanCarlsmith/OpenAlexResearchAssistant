@@ -1,0 +1,20 @@
+OpenAlexResearchAssistant Python test results
+Date: 2026-12-19 15:02 CST
+Python: 3.13.18
+Tests run: 8
+Failures: 0
+Errors: 0
+
+test_defaults_agree_with_the_shared_reference (test_parameters.Parameters.test_defaults_agree_with_the_shared_reference) ... ok
+test_defaults_are_valid (test_parameters.Parameters.test_defaults_are_valid) ... ok
+test_defaults_have_the_table_values (test_parameters.Parameters.test_defaults_have_the_table_values) ... ok
+test_table_has_eight_columns_and_unique_paths (test_parameters.Parameters.test_table_has_eight_columns_and_unique_paths) ... ok
+test_text_in_place_of_number_is_rejected (test_parameters.Parameters.test_text_in_place_of_number_is_rejected) ... ok
+test_unknown_and_missing_parameters_are_rejected (test_parameters.Parameters.test_unknown_and_missing_parameters_are_rejected) ... ok
+test_unknown_option_is_rejected (test_parameters.Parameters.test_unknown_option_is_rejected) ... ok
+test_value_outside_range_is_rejected (test_parameters.Parameters.test_value_outside_range_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.003s
+
+OK

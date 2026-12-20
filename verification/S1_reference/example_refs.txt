@@ -1,0 +1,16 @@
+Lovelace, A., & Bohr, N. H. (2019). Quantum frequency conversion of Rb photons & telecom light. Optics Letters, 44(2), 219-222. https://doi.org/10.1000/abc
+
+Unknown author (2021). A preprint with no venue.
+
+Lovelace, A. (2019). Another paper by the same first author. Phys. Rev. A, 99, 1. https://doi.org/10.1000/xyz
+
+Müller, K., Two, B., Three, C., Four, D., Five, E., Six, F., et al. (1998). Plate modes after Schrödinger. Handbook of Optics, 3, 10-20. https://doi.org/10.1000/chapter
+
+Aristotle (n.d.). On vibrating plates.
+
+Planck, M. (1950). A much cited foundation. Annalen. https://doi.org/10.1000/ten
+
+Meitner, L. (1960). A second foundation. Springer.
+
+Author, N. (2024). A later citing paper.
+

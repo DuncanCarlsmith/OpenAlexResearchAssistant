@@ -1,0 +1,3 @@
+```json
+{"system_studied": "Thin metal plate vibrating at certain frequencies, producing Chladni figures (nodal-line patterns)", "method": "Derivation of a PDE for nodal lines, solved with a finite difference method", "key_result": null, "limitations": null, "quantities": [{"name": "plate material", "value": "metal", "unit": null, "quote": "a thin metal plate"}]}
+```

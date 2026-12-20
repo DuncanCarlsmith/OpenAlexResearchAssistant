@@ -1,0 +1,10 @@
+[
+{"id": "W2510108522", "score": 2, "reason": "Title suggests vibration modes of violin and instrument plates, which may involve Chladni patterns, but the abstract is unavailable.", "basis": "title_only"},
+{"id": "W2337420224", "score": 5, "reason": "Explains currents over a vibrating Chladni plate and Savart's finding that fine powder gathers at antinodes while sand collects at nodes.", "basis": "abstract"},
+{"id": "W2101405582", "score": 5, "reason": "Simulates regular and inverse Chladni patterns on a resonating plate, comparing sand-like granular behaviour with fine-particle air-driven motion.", "basis": "abstract"},
+{"id": "W2133887495", "score": 3, "reason": "Uses Chladni figures as a measurement tool for paperboard elastic constants rather than studying how particles form the patterns.", "basis": "abstract"},
+{"id": "W583696941", "score": 4, "reason": "Models and computes nodal lines of vibrating plates and relates them to sand-based Chladni figure experiments.", "basis": "abstract"},
+{"id": "W2067972006", "score": 3, "reason": "Produces Chladni figures on metal bodies using solid carbon dioxide instead of sand, so it concerns the figures but not the particle mechanism.", "basis": "abstract"},
+{"id": "W1967305504", "score": 2, "reason": "Title refers to forming powder striations, which may relate to powder patterns, but the abstract is unavailable.", "basis": "title_only"},
+{"id": "W7139398236", "score": 4, "reason": "Describes sand or poppy seed on a vibrating plate moving to minimal-vibration areas to form Chladni figures.", "basis": "abstract"}
+]

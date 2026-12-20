@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<!-- start_python.html: a short page shown in the viewer of index.html. Drafted by Claude for Duncan Carlsmith, 2026-12-20. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get started in Python</title>
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<div class="page">
+<h1>Get started in Python</h1>
+<p>The Python package uses the standard library alone. It was run with Python 3.10 and 3.13.</p>
+<h2>The example, without an account</h2>
+<pre>python3 Python/run_search.py</pre>
+<p>The script reads the saved search and the saved model replies of the Chladni example, sends no request, and opens the summary page in the web browser.</p>
+<h2>A search of one's own</h2>
+<pre>python3 Python/run_search.py "Rubin asteroids" "Properties of new asteroids found to date by Rubin Observatory" --hint "size, orbital period, composition"</pre>
+<p>The other settings are options, shown with <code>python3 Python/run_search.py --help</code>. The folder <code>Python/examples</code> has four shell scripts with every option written out.</p>
+<h2>Where the files go</h2>
+<p>The files of a run are written to the folder <code>output</code> of the project folder, with the date and time of the run in each name. The file with the ending <code>.html</code> is the summary.</p>
+</div>
+</body>
+</html>

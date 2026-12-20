@@ -1,0 +1,81 @@
+TY  - JOUR
+AU  - Lovelace, Ada
+AU  - Bohr, Niels Henrik
+TI  - Quantum frequency conversion of Rb photons & telecom light
+PY  - 2019
+JO  - Optics Letters
+VL  - 44
+IS  - 2
+SP  - 219
+EP  - 222
+AB  - Sagnac loops are-great "quoted" {brace} loops x A&B
+DO  - 10.1000/abc
+UR  - https://doi.org/10.1000/abc
+ER  - 
+
+TY  - UNPB
+TI  - A preprint with no venue
+PY  - 2021
+ER  - 
+
+TY  - JOUR
+AU  - Lovelace, Ada
+TI  - Another paper by the same first author
+PY  - 2019
+JO  - Phys. Rev. A
+VL  - 99
+SP  - 1
+EP  - 1
+AB  - Hello world
+DO  - 10.1000/xyz
+UR  - https://doi.org/10.1000/xyz
+ER  - 
+
+TY  - CHAP
+AU  - Müller, Karl
+AU  - Two, B
+AU  - Three, C
+AU  - Four, D
+AU  - Five, E
+AU  - Six, F
+AU  - Seven, G
+AU  - Eight, H
+TI  - Plate modes after Schrödinger.
+PY  - 1998
+JO  - Handbook of Optics
+VL  - 3
+SP  - 10
+EP  - 20
+AB  - Modes of plates
+DO  - 10.1000/chapter
+UR  - https://doi.org/10.1000/chapter
+ER  - 
+
+TY  - THES
+AU  - Aristotle
+TI  - On vibrating plates
+ER  - 
+
+TY  - JOUR
+AU  - Planck, Max
+TI  - A much cited foundation
+PY  - 1950
+JO  - Annalen
+AB  - Foundations
+DO  - 10.1000/ten
+UR  - https://doi.org/10.1000/ten
+ER  - 
+
+TY  - BOOK
+AU  - Meitner, Lise
+TI  - A second foundation
+PY  - 1960
+JO  - Springer
+ER  - 
+
+TY  - JOUR
+AU  - Author, New
+TI  - A later citing paper
+PY  - 2024
+ER  - 
+

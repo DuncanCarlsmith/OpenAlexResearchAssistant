@@ -1,0 +1,12 @@
+```json
+[
+  {"id": "W1988098747", "score": 2, "reason": "Violin plate modal study; Chladni patterns are one of several eigenmode-determination methods, not the focus.", "basis": "abstract"},
+  {"id": "W2944055125", "score": 5, "reason": "Directly studies heavy particle motion and patterns on a resonating Chladni plate, including submerged plates.", "basis": "abstract"},
+  {"id": "W2066747160", "score": 5, "reason": "Explains inverse Chladni patterns where grains collect at antinodes, a core sand-pattern mechanism.", "basis": "abstract"},
+  {"id": "W2012845880", "score": 3, "reason": "Classifies nodal patterns of free square plates and references Chladni's frequency observations; sand not explicitly discussed.", "basis": "abstract"},
+  {"id": "W3200757859", "score": 5, "reason": "Assembles particles on a centrally actuated Chladni plate via vibration-driven motion, directly on topic.", "basis": "abstract"},
+  {"id": "W2885053446", "score": 4, "reason": "Axisymmetric vibrations of a circular Chladni plate in air and water; likely relevant to particle patterns but abstract unavailable.", "basis": "title_only"},
+  {"id": "W2321471574", "score": 0, "reason": "Title concerns optical vortices and twisted light, unrelated to plate vibration or Chladni figures.", "basis": "title_only"},
+  {"id": "W2085028538", "score": 3, "reason": "Laser speckle method produces patterns analogous to Chladni sand patterns; an optical alternative rather than sand itself.", "basis": "abstract"}
+]
+```

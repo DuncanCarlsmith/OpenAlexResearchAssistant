@@ -1,0 +1,52 @@
+OpenAlexResearchAssistant MATLAB test results
+Date: 2026-12-19 17:58
+Version: 26.2.0.3386108 (R2026b)
+Tests run: 46
+Failures: 0
+
+screen scores and file ... ok 
+screen in batches ... ok 
+second run is answered from the cache ... ok 
+cache file name is the SHA-256 digest ... ok 
+extract checks quotes ... ok 
+extract uses the score limit ... ok 
+long abstract is cut at a word and marked ... ok 
+synthesis agrees with the reference ... ok 
+cut off reply is reported and not cached ... ok 
+OpenAI-compatible provider ... ok 
+request errors ... ok 
+input errors ... ok 
+min score without matching records ... ok 
+key from the environment ... ok 
+table has eight columns and unique paths ... ok 
+defaults have the table values ... ok 
+defaults are valid ... ok 
+value outside range is rejected ... ok 
+text in place of number is rejected ... ok 
+unknown option is rejected ... ok 
+unknown and missing parameters are rejected ... ok 
+defaults agree with the shared reference ... ok 
+sample agrees with the reference ... ok 
+synthesis agrees with the reference ... ok 
+text is escaped and unsafe links are dropped ... ok 
+title and output ... ok 
+converters are tried in order ... ok 
+chrome command ... ok 
+no converter is not an error ... ok 
+exit status zero without a file is a failure ... ok 
+missing file ... ok 
+paging collects all records ... ok 
+record fields ... ok 
+max results truncates ... ok 
+page is no larger than the number wanted ... ok 
+papers table in MATLAB ... ok 
+filter ... ok 
+author search resolves the name ... ok 
+metrics agree with hand calculation ... ok 
+topic search has no indices ... ok 
+snowball adds references and citing works ... ok 
+request is repeated after status 429 ... ok 
+refused request and key removal ... ok 
+select list is dropped after status 400 ... ok 
+input errors ... ok 
+export files agree with the reference ... ok 

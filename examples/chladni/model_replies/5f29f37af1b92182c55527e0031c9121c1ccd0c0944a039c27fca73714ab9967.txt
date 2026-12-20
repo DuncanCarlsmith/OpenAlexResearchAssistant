@@ -1,0 +1,3 @@
+```json
+{"system_studied": null, "method": null, "key_result": null, "limitations": null, "quantities": []}
+```

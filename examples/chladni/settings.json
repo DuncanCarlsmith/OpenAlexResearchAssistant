@@ -1,0 +1,8 @@
+{
+  "searchText": "Chladni plate",
+  "topic": "how sand and powder form Chladni figures on vibrating plates",
+  "hint": "plate material, plate size, frequency",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "minScore": 3
+}

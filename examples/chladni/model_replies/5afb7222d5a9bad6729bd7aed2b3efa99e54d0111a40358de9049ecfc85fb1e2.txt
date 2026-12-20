@@ -1,0 +1,62 @@
+# Literature Overview: Sand and Powder Patterns on Vibrating Plates (Chladni Figures)
+
+## Summary
+
+The records describe Chladni figures, in which grains on a vibrating plate collect along quiescent nodal lines, and the related "inverse" patterns, in which fine powders collect at antinodes. Early work attributes the basic figures to Chladni [W2070274335][W2102120412]. Faraday's explanation of the fine-powder case rests on air currents [W3092380093], and later studies test and extend that account with simulations, theory, and liquid and submerged experiments [W2153543056][W1985961607][W2944055125][W2346638558]. Other records cover the mathematics of plate modes [W2022798772][W1971619190][W2325013175], experimental and teaching methods [W2073195995][W3046800934][W4399525184], and recent work on programmed particle assembly [W3200757859]. Several records have no abstract, so they are noted by title only.
+
+## Historical Foundations
+
+- Chladni's figures on square and other plates were studied in detail by Wheatstone, who attributes their discovery to Chladni alone and proposes a two-number notation for them [W2070274335][W3092582892].
+- Faraday describes the figures as indicating the quiescent parts of plates, which are the nodal lines [W2102120412][W3092380093].
+- Chladni also observed that light shavings from a violin bow collected at the most violently agitated parts of the plate, not at the nodal lines [W2102120412].
+- Waller examined the complete set of Chladni's figures on circular plates and found that a subsidiary mode with diametral nodes is often combined with a principal figure of nearly identical period [W2022798772].
+- Colwell and coworkers argue that Kirchhoff's circular-plate solution is a special case giving only circles and diameters, and that a generalized solution can compute the more intricate figures found by Chladni [W1971619190].
+- Rayleigh's calculation of Chladni figures for a square plate is recorded, but no abstract is available [W2325013175].
+
+## Mechanisms for Sand Versus Fine Powder
+
+- Savart found that very fine powder does not settle at the nodal lines as sand does, but forms a cloud that settles over the places of maximum vibration [W2090729105][W3092504061].
+- Savart proposed that secondary modes with horizontal parts could let light powders settle; Faraday judged this explanation unsatisfactory [W3092380093].
+- Faraday attributed the effect to air currents: flow from the nodal lines toward the centres of maximum oscillation, then up and back toward the nodes, forming vortices that carry light particles [W3092380093]. Strutt traced the same effect to air currents rising from the plate at the points of maximum vibration and falling back at the nodes [W2090729105].
+- Strutt notes that in a vacuum the phenomena observed by Savart do not occur, and all kinds of powder collect at the nodes [W2090729105]. Strutt treats the motion as two-dimensional and the fluid as incompressible [W2090729105].
+- Thomas and Squires report that a heap of fine powder experiences a free-flight interval in which pressure gradients drive powder centrewards, supporting Faraday's proposal [W1985961607].
+- Van Gerner and coworkers report that the time-averaged Eulerian air velocity points toward the nodal lines, while the Lagrangian velocity of a tracer moving with the air points toward the antinodes [W2153543056].
+- Van Gerner and coworkers also argue that when plate acceleration does not exceed g, particles roll to the antinodes regardless of size, even without air [W2066747160].
+- Abramian and coworkers describe the grain-formation mechanism as still debated and propose space-dependent diffusion, in which grains gather where diffusivity is low, tested on a vibrating membrane [W4411873607].
+- Arango and Reyes propose a stochastic model in which particle motion is explained by the stochastic stability of equilibrium solutions [W2335989238].
+- Andrade and Smith investigate the conditions governing the movement of small particles on a vibrating surface, reporting close agreement between experiment and theory [W2022750668].
+- Van Gerner's thesis frames these phenomena as a competition between Stokesian forces (drag, air pressure) and Newtonian forces (collisions, gravity), and uses a hybrid numerical code to study Faraday heaps and regular and inverse Chladni patterns [W2101405582].
+
+## Inverse Patterns in Liquids and Submerged Systems
+
+- Latifi and coworkers show experimentally that sub-mm heavy particles on a submerged plate can move toward antinodes, with acoustic radiation force and lateral effective weight dominant at that scale [W2944055125].
+- Vuillermet and coworkers form two-dimensional Chladni patterns of microbeads in liquid. They attribute antinodal gathering to microscale streaming near the plate, combined with reduced gravity from buoyancy [W2346638558]. They also report collective rotation of beads for higher modes [W2346638558].
+- Lei's numerical study of circular plates in water finds that acoustic radiation forces are crucial for inverse patterns, and that in-plane radiation forces may contribute more than streaming [W2592858665]. Lei also reports that the threshold particle sizes scale linearly with plate radius and fluid viscosity, and inversely with plate thickness [W2592858665].
+- A Russian study of a membrane under a thin water layer reports that grains concentrate both at minimum and at maximum amplitude, and derives a potential for radiation forces on a grain [W71058461].
+
+## Methods, Demonstrations, and Modal Analysis
+
+- Jensen produced Chladni figures by continuous excitation, placing thin metal plates in the sound field of a loudspeaker driven by an audio oscillator and amplifier [W2073195995]. Waller interprets Jensen's figures as normal modes whose antinodal centres are distorted by the method of excitation [W2030549094].
+- Kumar and coworkers used sand on aluminium plates driven by a mechanical vibrator and sine-wave generator, sweeping frequency, and validated with finite-element modal analysis [W3046800934].
+- Suciu and Karimine measured plate displacement with a laser sensor, identified resonant and anti-resonant modes, and observed transitions between resonant patterns via non-resonant ones [W4399525184]. A later Suciu and coauthors paper links the shape of nodal lines near the edges and excitation point to the excitation frequency [W4406609216].
+- Cortel used two powders to produce two-colour figures in which nodes and antinodes show different colours [W3198138202].
+- Hansen describes using sand to show standing-wave patterns, and adds a microphone-based phase-mapping method and finite-element animation [W2082591715]. Isakson describes a demonstration using an air acoustic source [W2087838497].
+- Neres and coworkers, in Portuguese, present an experimental apparatus and a GeoGebra interface based on square-plate wave-equation solutions, and examine how resonance frequency scales with the inverse square of the side length [W4393981018].
+- Brčić compares experimental and MATLAB-simulated figures for square and circular aluminium plates [W3124346237].
+- Coughlin treats sand patterns as nodes of two-dimensional standing waves and uses an idealized rectangular membrane to predict the patterns [W2955491809]. Howard's student work record carries the same abstract text [W3007687072].
+- Comer and coworkers revisit Chladni plates, but no abstract is available [W2069204859]. Colwell, Stewart, and Arnett's related plate-figure work is recorded by title only [W2024187205][W1971619190].
+
+## Programmable Assembly and Control
+
+- Kopitca and coworkers use time-varying, spatially nonlinear vibration fields on a Chladni plate to assemble up to a hundred submillimetre particles into two-dimensional shapes, iteratively reducing the difference from a target distribution [W3200757859]. They state that this goes beyond the intrinsic limits of periodic patterning [W3200757859].
+- Kopitca's autonomous-formation record is listed by title only [W3196465377]. Zhou, Hou, and Pei's paper on in-place rotation of particles and time-average vibrational vortices is also listed by title only [W3205176958].
+- Latifi and coworkers also describe controlling single particles and swarms on a submerged plate [W2944055125].
+
+## Open Questions and Gaps
+
+- Mechanism remains contested. Abramian and coworkers describe the mechanism as still debated [W4411873607], and the records present several competing accounts: air currents [W3092380093][W2153543056], air-independent acceleration effects [W2066747160], diffusion [W4411873607], and stochastic stability [W2335989238].
+- Whether air-induced transport or radiation forces dominate is not settled across media. Lei's work suggests radiation forces are important in liquids [W2592858665], while Van Gerner's work emphasizes air currents for light particles in air [W2153543056].
+- Strutt's analysis assumes two-dimensional, incompressible motion [W2090729105]. The records do not show whether this holds for real three-dimensional plates.
+- Several records lack abstracts, including Comer and coworkers [W2069204859], Colwell [W2024187205], Wani and coworkers' review [W4395025855], Kopitca's thesis [W3196465377], and Zhou and coworkers [W3205176958]. Their claims cannot be verified from the provided text.
+- Some records are duplicate or near-duplicate versions of the same work, including Faraday's 1831 and 1837 papers [W2102120412][W3092380093], Strutt's 1884, 1883, and 2009 versions [W2090729105][W3092504061][W2337420224], Wheatstone's 1833 and 1837 papers [W2070274335][W3092582892], and Coughlin and Howard [W2955491809][W3007687072]. Citation counts for these should be checked before weighting them.
+- The records contain little on the effect of plate material, thickness, and damping beyond the cases noted above [W4399525184][W4406609216][W2592858665], and no direct comparison across these factors.

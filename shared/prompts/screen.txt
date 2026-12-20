@@ -1,0 +1,6 @@
+Topic of interest: {{topic}}
+
+Score each record for relevance to the topic: 0 = unrelated, 1 = tangential, 2 = background, 3 = relevant, 4 = highly relevant, 5 = central.
+Return ONLY a JSON array with one object per record, in order: [{"id": "...", "score": 0-5, "reason": "at most {{reasonWords}} words", "basis": "abstract" or "title_only"}]
+
+{{records}}

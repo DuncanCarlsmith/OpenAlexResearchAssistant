@@ -1,0 +1,7 @@
+Topic: {{topic}}
+
+Write a structured literature overview in Markdown: a short summary, then themed sections, then open questions or gaps visible in these records. Support every factual claim with one or more bracketed ids exactly as given, like [W123]. Cite only ids listed below. Do not add any reference list; one will be attached. Do not state anything not supported by the provided text. Do not use bold or italic text.
+
+Records:
+
+{{records}}

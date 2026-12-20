@@ -1,0 +1,10 @@
+[
+{"id": "W4249501486", "score": 2, "reason": "Title suggests a general acoustics problem collection; Chladni content cannot be verified without an abstract.", "basis": "title_only"},
+{"id": "W4213372285", "score": 4, "reason": "Title directly concerns vibratory forms of circular plates, the mode patterns underlying Chladni figures.", "basis": "title_only"},
+{"id": "W71058461", "score": 5, "reason": "Experimental study of sand grains forming and transforming Chladni figures on a vibrating membrane.", "basis": "abstract"},
+{"id": "W2770328508", "score": 4, "reason": "Historical and educational review of Chladni's discovery of figure formation on resonant plates with sand.", "basis": "abstract"},
+{"id": "W2087838497", "score": 5, "reason": "Demonstrates Chladni patterns formed with sand on a plate driven by an acoustic source.", "basis": "abstract"},
+{"id": "W4393981018", "score": 5, "reason": "Experimental Chladni figures from grains on square metal plates, with resonance and modelling analysis.", "basis": "abstract"},
+{"id": "W1665577090", "score": 4, "reason": "Title centres on excitation and characterization of Chladni plate patterns; no abstract available.", "basis": "title_only"},
+{"id": "W2008414454", "score": 4, "reason": "Title centres on Chladni figures as sound experiments; the record's text is only a citation, so the assessment rests on the title.", "basis": "title_only"}
+]

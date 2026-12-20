@@ -1,0 +1,10 @@
+[
+{"id": "W3205176958", "score": 5, "reason": "Directly studies particle rotation and vibrational vortices on a Chladni plate, the core phenomenon of the topic.", "basis": "title_only"},
+{"id": "W3208013895", "score": 4, "reason": "Describes particulate matter on a Chladni plate forming nodal patterns from sound, though applied to aircraft engine noise analysis.", "basis": "abstract"},
+{"id": "W2924103859", "score": 2, "reason": "Literary and philosophical history of Chladni's sand figures; background context, not the physical mechanism.", "basis": "abstract"},
+{"id": "W2554430968", "score": 2, "reason": "Molecular self-assembly on graphene nanoresonators, only inspired by Chladni plate higher-order modes; analogy, not sand patterns.", "basis": "abstract"},
+{"id": "W2462332084", "score": 3, "reason": "Resonant modes of RLC networks; uses experimental Chladni nodal-line patterns to validate the coupling model.", "basis": "abstract"},
+{"id": "W1967464406", "score": 1, "reason": "Photogrammetric displacement measurement; could apply to plate vibration, but title alone gives no link to Chladni figures.", "basis": "title_only"},
+{"id": "W7201842436", "score": 1, "reason": "AI hardware paper mentioning Chladni-plate frequency alignment of nanotubes as one speculative stage; not about sand patterns.", "basis": "abstract"},
+{"id": "W7153493054", "score": 0, "reason": "Pre-geometric substrate theory with no connection to vibrating plates, sand, or Chladni figures.", "basis": "abstract"}
+]

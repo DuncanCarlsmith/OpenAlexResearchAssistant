@@ -1,0 +1,3 @@
+```json
+{"system_studied": "Circular elastic plate floating on a liquid surface, cantilevered at the center to a vertical support, in bounded and unbounded water basins with bottom unevenness", "method": "Numerical and analytical studies using the theory of long waves in shallow water and the Euler beam vibration approximation", "key_result": "Dependence of the natural and quasinatural frequencies of Chladni figures on the plate's geometric parameters and the vibration region, in the presence of bottom unevenness", "limitations": "Restricted to the case of circular symmetry and relies on approximations (shallow-water long-wave theory and Euler beam vibrations); the abstract does not explicitly state limitations", "quantities": []}
+```

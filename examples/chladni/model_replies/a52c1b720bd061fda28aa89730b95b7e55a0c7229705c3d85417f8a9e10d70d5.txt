@@ -1,0 +1,10 @@
+[
+{"id": "W2325013175", "score": 4, "reason": "Title directly concerns calculating Chladni figures on a square plate, central to the topic though not about sand dynamics.", "basis": "title_only"},
+{"id": "W2756349350", "score": 3, "reason": "Surveys wave-function statistics of billiards, framed by Chladni's sand figures; Chladni patterns are motivation rather than the focus.", "basis": "abstract"},
+{"id": "W2587170609", "score": 1, "reason": "Music theory book that mentions Chladni plates only as one instrument among many; not about sand figure formation.", "basis": "abstract"},
+{"id": "W2059793594", "score": 3, "reason": "Biography of Chladni, the originator of the sand-figure method; relevant historical background.", "basis": "title_only"},
+{"id": "W1985961607", "score": 5, "reason": "Directly examines how fine powder collects into Chladni heaps on vibrating plates, including the mechanism of powder circulation.", "basis": "abstract"},
+{"id": "W2031532604", "score": 3, "reason": "Title indicates Chladni patterns on violin plates and shells; relevant to plate vibration figures, though application-focused.", "basis": "title_only"},
+{"id": "W2885118796", "score": 1, "reason": "Finite-element software paper that uses Chladni plates only as one biharmonic eigenvalue test case.", "basis": "abstract"},
+{"id": "W2078794243", "score": 3, "reason": "Uses Chladni sand figures as a motivating example for PDE eigenvalue problems on vibrating plates; not about powder dynamics.", "basis": "abstract"}
+]

@@ -1,0 +1,1 @@
+{"id": "msg_1", "type": "message", "role": "assistant", "content": [{"type": "text", "text": "# Overview\n\nPlates vibrate in loops [W1][W3]. Chapters exist"}], "stop_reason": "max_tokens", "usage": {"input_tokens": 10, "output_tokens": 10}}

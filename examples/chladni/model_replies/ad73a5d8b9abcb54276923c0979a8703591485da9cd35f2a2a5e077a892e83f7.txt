@@ -1,0 +1,10 @@
+[
+{"id": "W3046800934", "score": 5, "reason": "Directly demonstrates sand forming Chladni figures on vibrating plates, linking patterns to nodes, antinodes and excitation frequency.", "basis": "abstract"},
+{"id": "W1973283968", "score": 4, "reason": "Proposes and experimentally checks a model for Chladni figures on a circular thin plate with open boundaries.", "basis": "abstract"},
+{"id": "W2024187205", "score": 5, "reason": "Title indicates a study of Chladni figures on square plates, the core subject; no abstract available.", "basis": "title_only"},
+{"id": "W4411873607", "score": 5, "reason": "Explains how grains form Chladni patterns on a vibrating membrane via space-dependent diffusion, with experiments.", "basis": "abstract"},
+{"id": "W2982868752", "score": 2, "reason": "Historical seismology paper that mentions Chladni's sand-and-plate technique only as background to earthquake research.", "basis": "abstract"},
+{"id": "W2900208867", "score": 3, "reason": "Uses Chladni patterns as an inverse method to estimate orthotropic plate elastic constants, a related application rather than pattern formation.", "basis": "abstract"},
+{"id": "W2055610465", "score": 4, "reason": "Comment on a paper titled 'Chladni plates revisited', so it addresses Chladni plate physics; no abstract available.", "basis": "title_only"},
+{"id": "W1645784306", "score": 2, "reason": "Guitar soundboard vibration model that records Chladni patterns as mode shapes; Chladni figures are a tool, not the focus.", "basis": "abstract"}
+]

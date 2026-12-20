@@ -1,0 +1,12 @@
+```json
+[
+  {"id": "W78435177", "score": 2, "reason": "Generic title on two-dimensional vibrations; may cover plate modes but no abstract to confirm Chladni or powder content.", "basis": "title_only"},
+  {"id": "W3196465377", "score": 5, "reason": "Title directly concerns user-specified pattern formation on a Chladni plate, central to the topic; no abstract to confirm sand or powder use.", "basis": "title_only"},
+  {"id": "W4399525184", "score": 5, "reason": "Visualizes Chladni patterns on vibrating plates and links them to particle motion; sand or powder not explicitly named.", "basis": "abstract"},
+  {"id": "W2085886682", "score": 3, "reason": "Title names Chladni plates and magnetostrictive excitation, relevant to driving the plates; no abstract to confirm content.", "basis": "title_only"},
+  {"id": "W2022888406", "score": 3, "reason": "Title names Chladni plate vibrations; the abstract field holds only a citation, so content is unverified.", "basis": "title_only"},
+  {"id": "W3205266399", "score": 4, "reason": "Experimental and theoretical study of Chladni figures on annular plates, including control by frequency; sand or powder not mentioned.", "basis": "abstract"},
+  {"id": "W4406609216", "score": 5, "reason": "Studies actual Chladni nodal-line patterns on square plates versus frequency, linked to micro-particle motion; powder not explicitly named.", "basis": "abstract"},
+  {"id": "W2356599245", "score": 4, "reason": "Experimental and theoretical study of Chladni figures on circular plates across frequencies; sand or powder not mentioned.", "basis": "abstract"}
+]
+```

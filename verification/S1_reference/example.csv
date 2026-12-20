@@ -1,0 +1,9 @@
+﻿id,doi,title,authors,year,venue,type,citations,volume,issue,first_page,last_page,abstract,topic,keywords,language,is_retracted,oa_url,origin
+W1,10.1000/abc,Quantum frequency conversion of Rb photons & telecom light,Ada Lovelace; Niels Henrik Bohr,2019,Optics Letters,article,120,44,2,219,222,"Sagnac loops are-great ""quoted"" {brace} loops x A&B",Nonlinear optics,frequency conversion; Sagnac,en,false,https://example.org/1.pdf,search
+W2,,A preprint with no venue,,2021,,preprint,3,,,,,,,,,false,,search
+W3,10.1000/xyz,Another paper by the same first author,Ada Lovelace,2019,Phys. Rev. A,article,3,99,,1,1,Hello world,,,en,true,,search
+W4,10.1000/chapter,Plate modes after Schrödinger.,Karl Müller; B Two; C Three; D Four; E Five; F Six; G Seven; H Eight,1998,Handbook of Optics,book-chapter,50,3,,10,20,Modes of plates,,,,false,https://example.org/4,search
+W5,,On vibrating plates,Aristotle,0,,dissertation,0,,,,,,,,,false,,search
+W10,10.1000/ten,A much cited foundation,Max Planck,1950,Annalen,article,1900,,,,,Foundations,,,,false,,snowball_refs
+W11,,A second foundation,Lise Meitner,1960,Springer,book,400,,,,,,,,,false,,snowball_refs
+W20,,A later citing paper,New Author,2024,,article,2,,,,,,,,,false,,snowball_cites

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<!-- overview.html: a short page shown in the viewer of index.html. Drafted by Claude for Duncan Carlsmith, 2026-12-20. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What it does</title>
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<div class="page">
+<h1>What it does</h1>
+<p>A literature search in a new field often starts with a few words and returns hundreds or thousands of works. <a href="https://openalex.org" target="_blank" rel="noopener">OpenAlex</a> is a free and open index of scholarly works. A large language model can read the titles and abstracts of several works in one request.</p>
+<p>OpenAlexResearchAssistant holds two parallel packages, one in MATLAB and one in Python, with the same functions. The functions search OpenAlex, send the works to a model chosen by the user, and write a summary of the search results as an HTML page and as a Markdown file. The model is instructed to cite a work after each statement. Each citation is a link to a reference with a link to the work, so the user can browse the works and judge them.</p>
+<figure>
+<img src="../../docs/summary_page_example.png" alt="Three parts of a summary page: the top of the page, body sections with blue citation links, and the reference list with links to the works">
+<figcaption>Three parts of one summary page, from a search on the asteroids found by the Rubin Observatory. The blue underlined words are links.</figcaption>
+</figure>
+<p>The MATLAB Live Script of the package runs a worked example on Chladni figures from saved files, with no account and no request. With one setting changed, it sends a new search and new requests to a model.</p>
+<p>The package is not affiliated with OpenAlex.</p>
+</div>
+</body>
+</html>

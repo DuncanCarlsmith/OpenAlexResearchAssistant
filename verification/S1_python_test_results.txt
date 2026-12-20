@@ -1,0 +1,33 @@
+OpenAlexResearchAssistant Python test results
+Date: 2026-12-19 15:23 CST
+Python: 3.13.18
+Tests run: 21
+Failures: 0
+Errors: 0
+
+test_defaults_agree_with_the_shared_reference (test_parameters.Parameters.test_defaults_agree_with_the_shared_reference) ... ok
+test_defaults_are_valid (test_parameters.Parameters.test_defaults_are_valid) ... ok
+test_defaults_have_the_table_values (test_parameters.Parameters.test_defaults_have_the_table_values) ... ok
+test_table_has_eight_columns_and_unique_paths (test_parameters.Parameters.test_table_has_eight_columns_and_unique_paths) ... ok
+test_text_in_place_of_number_is_rejected (test_parameters.Parameters.test_text_in_place_of_number_is_rejected) ... ok
+test_unknown_and_missing_parameters_are_rejected (test_parameters.Parameters.test_unknown_and_missing_parameters_are_rejected) ... ok
+test_unknown_option_is_rejected (test_parameters.Parameters.test_unknown_option_is_rejected) ... ok
+test_value_outside_range_is_rejected (test_parameters.Parameters.test_value_outside_range_is_rejected) ... ok
+test_author_search_resolves_the_name (test_search.Search.test_author_search_resolves_the_name) ... ok
+test_export_files_agree_with_the_reference (test_search.Search.test_export_files_agree_with_the_reference) ... ok
+test_filter (test_search.Search.test_filter) ... ok
+test_input_errors (test_search.Search.test_input_errors) ... ok
+test_max_results_truncates (test_search.Search.test_max_results_truncates) ... ok
+test_metrics_agree_with_hand_calculation (test_search.Search.test_metrics_agree_with_hand_calculation) ... ok
+test_paging_collects_all_records (test_search.Search.test_paging_collects_all_records) ... ok
+test_record_fields (test_search.Search.test_record_fields) ... ok
+test_refused_request_and_key_removal (test_search.Search.test_refused_request_and_key_removal) ... ok
+test_request_is_repeated_after_status_429 (test_search.Search.test_request_is_repeated_after_status_429) ... ok
+test_select_list_is_dropped_after_status_400 (test_search.Search.test_select_list_is_dropped_after_status_400) ... ok
+test_snowball_adds_references_and_citing_works (test_search.Search.test_snowball_adds_references_and_citing_works) ... ok
+test_topic_search_has_no_indices (test_search.Search.test_topic_search_has_no_indices) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.014s
+
+OK

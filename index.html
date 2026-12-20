@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<!--
+index.html
+
+Purpose
+    Display page of the OpenAlexResearchAssistant package, for GitHub Pages or
+    for opening from the project folder. A band across the top has the
+    image, one sentence and three buttons. Below it, an index on the left
+    lists what can be seen, and a viewer on the right shows the chosen item:
+    short pages about the package, and real products of the package (the
+    summary page of the Chladni example and the exported Live Script).
+
+Files
+    site/site.css      styles
+    site/site.js       marks the item on show and sets the title of the viewer
+    site/images/       the splash image and the icon
+    site/pages/        the short pages
+
+Notes
+    Every item of the index is an ordinary link with the viewer as its
+    target, so the page works without the script. No file is loaded from
+    another site.
+
+Author: drafted by Claude for Duncan Carlsmith, 2026-12-20.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenAlex Research Assistant: search OpenAlex and get a cited summary with links</title>
+<meta name="description" content="A MATLAB and Python package that searches the OpenAlex index of scholarly works, has an AI model screen the works, and writes an HTML and Markdown summary with clickable references.">
+<link rel="icon" href="site/images/favicon.png" type="image/png">
+<link rel="stylesheet" href="site/site.css">
+</head>
+<body>
+<a class="skip" href="#viewer">Skip to the viewer</a>
+<div class="frame">
+
+<header class="band">
+<img src="site/images/splash.jpg" alt="">
+<div class="words">
+<h1>OpenAlex <span>Research Assistant</span></h1>
+<p>A few search words and one sentence on the subject become a summary of the literature in which every statement has a link to its source. In MATLAB and in Python, with an AI model of the user's choice.</p>
+</div>
+<div class="buttons">
+<a class="main" id="b-example" href="#example-summary">See an example summary</a>
+<a id="b-start" href="#start-matlab">Get started</a>
+<a href="https://github.com/DuncanCarlsmith/OpenAlexResearchAssistant">Get the code</a>
+</div>
+</header>
+
+<nav class="index" id="index" aria-label="Contents">
+<h2>About</h2>
+<ul>
+<li><a id="overview" href="site/pages/overview.html" target="viewer">What it does</a></li>
+<li><a id="steps" href="site/pages/steps.html" target="viewer">The steps of a run</a></li>
+<li><a id="limits" href="site/pages/limits.html" target="viewer">Limits</a></li>
+</ul>
+<h2>Products of a run</h2>
+<ul>
+<li><a id="example-summary" href="examples/chladni/chladni.screen.extract.synthesize.html" target="viewer">Summary page of the Chladni example</a></li>
+<li><a id="rubin" href="site/pages/rubin.html" target="viewer">A search on the Rubin asteroids</a></li>
+<li><a id="livescript" href="MATLAB/OpenAlexResearchAssistant.pdf" target="viewer">The Live Script (PDF)</a></li>
+</ul>
+<h2>Use it</h2>
+<ul>
+<li><a id="keys" href="site/pages/keys.html" target="viewer">Accounts and keys</a></li>
+<li><a id="start-matlab" href="site/pages/start_matlab.html" target="viewer">Get started in MATLAB</a></li>
+<li><a id="start-python" href="site/pages/start_python.html" target="viewer">Get started in Python</a></li>
+<li><a id="tests" href="site/pages/tests.html" target="viewer">Tests and verification</a></li>
+</ul>
+</nav>
+
+<main class="viewer">
+<div class="viewer-bar">
+<h2 id="viewer-title">What it does</h2>
+<a id="viewer-own" href="site/pages/overview.html" target="_blank" rel="noopener">Open this item in its own tab</a>
+</div>
+<iframe id="viewer" name="viewer" title="Viewer: the item chosen in the contents" src="site/pages/overview.html"></iframe>
+</main>
+
+</div>
+<script src="site/site.js"></script>
+<script>
+// The first two buttons of the band open items of the index.
+['b-example', 'b-start'].forEach(function (id) {
+  document.getElementById(id).addEventListener('click', function (event) {
+    event.preventDefault();
+    document.getElementById(this.getAttribute('href').slice(1)).click();
+  });
+});
+</script>
+</body>
+</html>

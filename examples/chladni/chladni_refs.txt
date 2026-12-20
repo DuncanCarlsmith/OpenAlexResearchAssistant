@@ -1,0 +1,284 @@
+Faraday, M. (1831). XVII. On a peculiar class of acoustical figures; and on certain forms assumed by groups of particles upon vibrating elastic surfaces. Philosophical Transactions of the Royal Society of London, 52(121), 299-340. https://doi.org/10.1098/rstl.1831.0018
+
+Strutt, J. W. (1884). I. On the circulation of air observed in Kundt’s tubes, and on some allied acoustical problems. Philosophical Transactions of the Royal Society of London, 1-21. https://doi.org/10.1098/rstl.1884.0002
+
+Zhou, Q. F., Sariola, V., Latifi, K., & Liimatainen, V. (2016). Controlling the motion of multiple objects on a Chladni plate. Nature Communications, 7(1), 12764. https://doi.org/10.1038/ncomms12764
+
+Rossing, T. D. (1982). Chladni’s law for vibrating plates. American Journal of Physics, 50(3), 271-274. https://doi.org/10.1119/1.12866
+
+Faraday, M. (1837). On a peculiar class of acoustical figures; and on certain forms assumed by groups of particles upon vibrating elastic surfaces. Abstracts of the Papers Printed in the Philosophical Transactions of the Royal Society of London, 49-51. https://doi.org/10.1098/rspl.1830.0024
+
+Vuillermet, G., Gires, P., Casset, F., & Poulain, C. (2016). Chladni Patterns in a Liquid at Microscale. Physical Review Letters, 116(18), 184501. https://doi.org/10.1103/physrevlett.116.184501
+
+Tuan, P. H., Wen, C. P., Chiang, P. Y., Yu, Y. T., Liang, H. C., Huang, K. F., et al. (2015). Exploring the resonant vibration of thin plates: Reconstruction of Chladni patterns and determination of resonant wave numbers. The Journal of the Acoustical Society of America, 137(4), 2113-2123. https://doi.org/10.1121/1.4916704
+
+Lei, J. (2017). Formation of inverse Chladni patterns in liquids at microscale: roles of acoustic radiation and streaming-induced drag forces. Microfluidics and Nanofluidics, 21(3), 50. https://doi.org/10.1007/s10404-017-1888-5
+
+Rayleigh, L. (1911). XXIV. On the calculation of Chladni's figures for a square plate. The London Edinburgh and Dublin Philosophical Magazine and Journal of Science, 22(128), 225-229. https://doi.org/10.1080/14786440808637121
+
+Jain, S. R., & Samajdar, R. (2017). Nodal portraits of quantum billiards: Domains, lines, and statistics. Reviews of Modern Physics, 89(4), 045005. https://doi.org/10.1103/revmodphys.89.045005
+
+Rehding, A. (2016). Instruments of Music Theory. University of Chicago Press eBooks, 22(4). https://doi.org/10.7208/chicago/9780226856322.001.0001
+
+Ullmann, D. (2007). Life and work of E.F.F. Chladni. The European Physical Journal Special Topics, 145(1), 25-32. https://doi.org/10.1140/epjst/e2007-00145-4
+
+Thomas, B., & Squires, A. M. (1998). Support for Faraday's View of Circulation in a Fine-Powder Chladni Heap. Physical Review Letters, 81(3), 574-577. https://doi.org/10.1103/physrevlett.81.574
+
+Gough, C. E. (2007). The violin: Chladni patterns, plates, shells and sounds. The European Physical Journal Special Topics, 145(1), 77-101. https://doi.org/10.1140/epjst/e2007-00149-0
+
+Kirby, R. C., & Mitchell, L. (2019). Code Generation for Generally Mapped Finite Elements. ACM Transactions on Mathematical Software, 45(4), 1-23. https://doi.org/10.1145/3361745
+
+Gander, M. J., & Kwok, F. (2012). Chladni Figures and the Tacoma Bridge: Motivating PDE Eigenvalue Problems via Vibrating Plates. SIAM Review, 54(3), 573-596. https://doi.org/10.1137/10081931x
+
+Molin, N., Lindgren, L., & Jansson, E. V. (1988). Parameters of violin plates and their influence on the plate modes. The Journal of the Acoustical Society of America, 83(1), 281-291. https://doi.org/10.1121/1.396430
+
+Latifi, K., Wijaya, H., & Zhou, Q. F. (2019). Motion of Heavy Particles on a Submerged Chladni Plate. Physical Review Letters, 122(18), 184301. https://doi.org/10.1103/physrevlett.122.184301
+
+Gerner, H. J. V., Hoef, M. A. V. D., Meer, D. V. D., & Weele, K. V. D. (2010). Inversion of Chladni patterns by tuning the vibrational acceleration. Physical Review E, 82(1), 012301. https://doi.org/10.1103/physreve.82.012301
+
+Waller, M. D. (1939). Vibrations of free square plates: part I. Normal vibrating modes. Proceedings of the Physical Society, 51(5), 831-844. https://doi.org/10.1088/0959-5309/51/5/312
+
+Kopitca, A., Latifi, K., & Zhou, Q. F. (2021). Programmable assembly of particles on a Chladni plate. Science Advances, 7(39), eabi7716. https://doi.org/10.1126/sciadv.abi7716
+
+Escaler, X., & Torre, O. D. L. (2018). Axisymmetric vibrations of a circular Chladni plate in air and fully submerged in water. Journal of Fluids and Structures, 82, 432-445. https://doi.org/10.1016/j.jfluidstructs.2018.07.017
+
+Courtial, J., & O’Holleran, K. (2007). Experiments with twisted light: Some of the mechanical and quantum-mechanical properties of optical vortices. The European Physical Journal Special Topics, 145(1), 35-47. https://doi.org/10.1140/epjst/e2007-00146-3
+
+Fernelius, N. C., & Tome, C. (1971). Vibration-Analysis Studies Using Changes of Laser Speckle*†. Journal of the Optical Society of America, 61(5), 566-572. https://doi.org/10.1364/josa.61.000566
+
+Raghu, M. (2018). A Study to Explore the Effects of Sound Vibrations on Consciousness. International Journal of Social Work and Human Services Practice, 6(3), 75-88. https://doi.org/10.13189/ijrh.2018.060302
+
+Lappa, M. (2014). Stationary solid particle attractors in standing waves. Physics of Fluids, 26(1), 013305. https://doi.org/10.1063/1.4862780
+
+Gerner, H. J. V., Weele, K. V. D., Hoef, M. A. V. D., & Meer, D. V. D. (2011). Air-induced inverse Chladni patterns. Journal of Fluid Mechanics, 689, 203-220. https://doi.org/10.1017/jfm.2011.411
+
+Stanciu, M. D., Coșereanu, C., Dinulică, F., & Bucur, V. (2020). Effect of wood species on vibration modes of violins plates. European Journal of Wood and Wood Products, 78(4), 785-799. https://doi.org/10.1007/s00107-020-01538-5
+
+Latifi, K., Kopitca, A., & Zhou, Q. F. (2020). Model-Free Control for Dynamic-Field Acoustic Manipulation Using Reinforcement Learning. IEEE Access, 8, 20597-20606. https://doi.org/10.1109/access.2020.2969277
+
+Hou, Z., Zhou, Z., Liu, P., & Pei, Y. (2021). Robotic Trajectories and Morphology Manipulation of Single Particle and Granular Materials by a Vibration Tweezer. Soft Robotics, 8(1), 1-9. https://doi.org/10.1089/soro.2019.0173
+
+Strutt, J. W. (1883). On the circulation of air observed in kundt’s tubes, and on some allied acoustical problems. Proceedings of the Royal Society of London, 36(228-231), 10-11. https://doi.org/10.1098/rspl.1883.0075
+
+Lei, J., Cheng, F., Liu, G., Li, K., & Guo, Z. (2020). Dexterous formation of unconventional Chladni patterns using standing bulk acoustic waves. Applied Physics Letters, 117(18), 184101. https://doi.org/10.1063/5.0032304
+
+Ковтун, І. І., Boiko, J., Петращук, С. А., & Kałaczyński, T. (2018). Theory and practice of vibration analysis in electronic packages. MATEC Web of Conferences, 182, 02015. https://doi.org/10.1051/matecconf/201818202015
+
+Grinsted, B. (1952). Nodal Pattern Analysis. Proceedings of the Institution of Mechanical Engineers, 166(1), 309-326. https://doi.org/10.1243/pime_proc_1952_166_033_02
+
+Crandall, S. H., & Wittig, L. E. (1972). Chladni's patterns for random vibration of a plate. NASA Technical Reports Server (NASA).
+
+Wheatstone, C. (1833). XXV. On the figures obtained by strewing sand on vibrating surfaces, commonly called acoustic figures. Philosophical Transactions of the Royal Society of London, 593-633. https://doi.org/10.1098/rstl.1833.0027
+
+Tuan, P. H., Lai, Y., Wen, C. P., Huang, K. F., & Chen, Y. F. (2018). Point-driven modern Chladni figures with symmetry breaking. Scientific Reports, 8(1), 10844. https://doi.org/10.1038/s41598-018-29244-6
+
+Waller, M. D. (1950). Vibrations of Free Elliptical Plates. Proceedings of the Physical Society Section B, 63(6), 451-455. https://doi.org/10.1088/0370-1301/63/6/307
+
+Latifi, K., Wijaya, H., & Zhou, Q. F. (2017). Multi-particle acoustic manipulation on a Chladni plate. International Conference on Manipulation, Automation and Robotics at Small Scales (MARSS), 1-7. https://doi.org/10.1109/marss.2017.8001920
+
+Tuan, P. H., Tung, J. C., Liang, H. C., Chiang, P. Y., Huang, K. F., & Chen, Y. (2015). Resolving the formation of modern Chladni figures. Europhysics Letters (EPL), 111(6), 64004. https://doi.org/10.1209/0295-5075/111/64004
+
+Waller, M. D. (1938). Vibrations of free circular plates. Part 3: A study of Chladni's original figures. Proceedings of the Physical Society, 50(1), 83-86. https://doi.org/10.1088/0959-5309/50/1/308
+
+Gaygol, S., & Wani, K. P. (2022). Modal analysis of plate to analyze the effect of mass stiffeners using the Chladni plate approach. Materials Today: Proceedings, 72, 1314-1321. https://doi.org/10.1016/j.matpr.2022.09.305
+
+Comer, J. R., Shepard, M., Henriksen, P. N., & Ramsier, R. D. (2004). Chladni plates revisited. American Journal of Physics, 72(10), 1345-1346. https://doi.org/10.1119/1.1758222
+
+Chatziioannou, V. (2019). Reconstruction of an early viola da gamba informed by physical modeling. The Journal of the Acoustical Society of America, 145(6), 3435-3442. https://doi.org/10.1121/1.5111135
+
+Arango, J., & Reyes, C. (2015). Stochastic Models for Chladni Figures. Proceedings of the Edinburgh Mathematical Society, 59(2), 287-300. https://doi.org/10.1017/s0013091515000139
+
+Tuan, P. H., Wen, C. P., Yu, Y. T., Liang, H. C., Huang, K. F., & Chen, Y. F. (2014). Exploring the distinction between experimental resonant modes and theoretical eigenmodes: From vibrating plates to laser cavities. Physical Review E, 89(2), 022911. https://doi.org/10.1103/physreve.89.022911
+
+GARMETT, W. (1878). Leidenfrost' Phenomenon. Nature, 17(441), 466. https://doi.org/10.1038/017466b0
+
+Ducceschi, M., Duran, S., Tahvanainen, H., & Ausiello, L. (2024). A method to estimate the rectangular orthotropic plate elastic constants using least-squares and Chladni patterns. Applied Acoustics, 220, 109949. https://doi.org/10.1016/j.apacoust.2024.109949
+
+Müller, T. (2013). Numerical Chladni figures. European Journal of Physics, 34(4), 1067-1074. https://doi.org/10.1088/0143-0807/34/4/1067
+
+Langley, A., & Taylor, P. H. (1979). Chladni patterns in random vibration. International Journal of Engineering Science, 17(9), 1039-1047. https://doi.org/10.1016/0020-7225(79)90025-9
+
+Worland, R. (2010). Chladni Patterns on Drumheads: A “Physics of Music” Experiment. The Physics Teacher, 49(1), 24-27. https://doi.org/10.1119/1.3527750
+
+Jensen, H. C. (1955). Production of Chladni Figures on Vibrating Plates Using Continuous Excitation. American Journal of Physics, 23(8), 503-505. https://doi.org/10.1119/1.1934080
+
+Hou, Z., Zhou, Z., Lv, Z., & Pei, Y. (2021). Particles separation using the inverse Chladni pattern enhanced local Brazil nut effect. Extreme Mechanics Letters, 49, 101466. https://doi.org/10.1016/j.eml.2021.101466
+
+Prest, J. E., Brown, B. J. T., Fielden, P. R., Wilkinson, S. J., & Hawkes, J. J. (2014). Scaling-up ultrasound standing wave enhanced sedimentation filters. Ultrasonics, 56, 260-270. https://doi.org/10.1016/j.ultras.2014.08.003
+
+Cho, H., Woo, J., Park, J., Lee, J., & Cho, S. (2025). Dust removal on solar panels of exploration rovers using Chladni patterns. Scientific Reports, 15(1), 1814. https://doi.org/10.1038/s41598-025-86363-7
+
+Arias-Alfonso, A. F., & Franco, C. A. (2021). The Creative Act in the Dialogue between Art and Mathematics. Mathematics, 9(13), 1517. https://doi.org/10.3390/math9131517
+
+Luo, Y., Feng, R., Li, X., & Liu, D. (2019). A simple approach to determine the mode shapes of Chladni plates based on the optical lever method. European Journal of Physics, 40(6), 065001. https://doi.org/10.1088/1361-6404/ab2e2b
+
+Bardell, N. (1994). Chladni Figures For Completely Free Parallelogram Plates: An Analytical Study. Journal of Sound and Vibration, 174(5), 655-676. https://doi.org/10.1006/jsvi.1994.1300
+
+Ikpe, A. E., Ndon, A., & Etuk, E. (2019). Response variation of Chladni patterns on vibrating elastic plate under electro-mechanical oscillation. Nigerian Journal of Technology, 38(3), 540. https://doi.org/10.4314/njt.v38i3.1
+
+Georgas, P., & Schajer, G. S. (2013). Simultaneous Measurement of Plate Natural Frequencies and Vibration Mode Shapes Using ESPI. Experimental Mechanics, 53(8), 1461-1466. https://doi.org/10.1007/s11340-013-9745-2
+
+Thomas, B., & Squires, A. M. (1998). Confirmation of Faraday's explanation of bunkering in vibrated granular beds. Powder Technology, 100(2-3), 200-210. https://doi.org/10.1016/s0032-5910(98)00141-7
+
+Andrade, E. N. D. C., & Smith, D. H. (1931). The method of formation of sand figures on a vibrating plate. Proceedings of the Physical Society, 43(4), 405-411. https://doi.org/10.1088/0959-5309/43/4/304
+
+Depew, J., & Bozkurt, H. S. (2025). The Cymatic Origin of Life: Ceramic Templating and Quantum-Hydrogenic (H₆-FDC) Patterning in Protocell Formation. Zenodo (CERN European Organization for Nuclear Research). https://doi.org/10.5281/zenodo.17756293
+
+Tseng, Y., Hsu, Y., Lai, Y., Yu, Y., Liang, H., Huang, K. F., et al. (2021). Exploiting Modern Chladni Plates to Analogously Manifest the Point Interaction. Applied Sciences, 11(21), 10094. https://doi.org/10.3390/app112110094
+
+Sato, J., Hutchings, I. M., & Woodhouse, J. (2007). Measurement of the Elastic Modulus of Paperboard from the Low-Frequency Vibration Modes of Rectangular Plates. JAPAN TAPPI JOURNAL, 61(7), 837-851. https://doi.org/10.2524/jtappij.61.837
+
+Stone, W. H. (1879). Elementary Lessons on Sound. The Musical Times and Singing Class Circular, 20(439), 487. https://doi.org/10.2307/3356675
+
+Randolph, L. (2026). The Cascade Universe: How Chladni's 1787 Experiment Predicted the Geometric Architecture of Reality. Zenodo (CERN European Organization for Nuclear Research). https://doi.org/10.5281/zenodo.18791921
+
+Baker, A. V., Csanád, M., Fellas, N., Atassi, N., Mgvdliashvili, I., & Oomen, P. (2024). Exploration of Resonant Modes for Circular and Polygonal Chladni Plates. Entropy, 26(3), 264. https://doi.org/10.3390/e26030264
+
+Shu, Y., Tseng, Y., Lai, Y., Yu, Y., Huang, K. F., & Chen, Y. F. (2022). Exploring the Origin of Maximum Entropy States Relevant to Resonant Modes in Modern Chladni Plates. Entropy, 24(2), 215. https://doi.org/10.3390/e24020215
+
+Dashti, S., Prakash, E., Hussain, F., & Carroll, F. (2020). Virtual Pottery: Deformable Sound Shape Modelling and Fabrication. International Conference on Cyberworlds (CW), 133-136. https://doi.org/10.1109/cw49994.2020.00028
+
+Pala, S., & Azgın, K. (2016). A MEMS square Chladni plate resonator. Journal of Micromechanics and Microengineering, 26(10), 105016. https://doi.org/10.1088/0960-1317/26/10/105016
+
+Ma, X., Zhang, J. W., & Yan, S. (2012). Experimental Modal Analysis and Modal Reproduce Experiment Research of a Chladini Plate. Applied Mechanics and Materials, 152-154, 1401-1405. https://doi.org/10.4028/www.scientific.net/amm.152-154.1401
+
+Zhou, Z., Hou, Z., & Pei, Y. (2021). In-place rotation of particles and time-average vibrational vortex on a Chladni plate. Extreme Mechanics Letters, 49, 101493. https://doi.org/10.1016/j.eml.2021.101493
+
+Miljković, D. (2021). Cymatics for Visual Representation of Aircraft Engine Noise. International Convention on Information and Communication Technology, Electronics and Microelectronics, 914-919. https://doi.org/10.23919/mipro52101.2021.9597165
+
+Lydon, S. P. (2018). Signatura rerum: Chladni’s Sound Figures in Schelling, August Schlegel, and Brentano. The Germanic Review: Literature, Culture, Theory, 93(4), 334-350. https://doi.org/10.1080/00168890.2018.1509051
+
+Wang, C., Zhang, C., Jiang, J., Wei, N., Park, H. S., & Rabczuk, T. (2016). Self-assembly of water molecules using graphene nanoresonators. RSC Advances, 6(112), 110466-110470. https://doi.org/10.1039/c6ra22475j
+
+Tuan, P. H., Liang, H. C., Tung, J. C., Chiang, P. Y., Huang, K. F., & Chen, Y. F. (2015). Manifesting the evolution of eigenstates from quantum billiards to singular billiards in the strongly coupled limit with a truncated basis by using RLC networks. Physical Review E, 92(6), 062906. https://doi.org/10.1103/physreve.92.062906
+
+Wasil, B. A., Merchant, D. C., & Vecchio, J. J. D. (1965). Photogrammetric measurements of dynamic displacements. Experimental Mechanics, 5(10), 332-339. https://doi.org/10.1007/bf02327536
+
+Depew, J. (2026). AI as a New Kind of Mind: The Physical Substrate of AI Behavior and the Conditions for Coherent Machine Intelligence. Zenodo (CERN European Organization for Nuclear Research). https://doi.org/10.5281/zenodo.21788400
+
+Knight, A. (2026). Sci - Pre-Veil Mechanics Volume I: Upper and Lower Bound Mechanics of the Pre-Geometric Substrate. Zenodo (CERN European Organization for Nuclear Research). https://doi.org/10.5281/zenodo.19507308
+
+Kumar, A., Chary, S. S., & Wani, K. P. (2020). Modal Analysis of Chladni Plate Using Cymatics. SAE Technical Paper Series, 1. https://doi.org/10.4271/2020-28-0320
+
+Mandujano, H. A. T., Mijares-Bernal, G., & Ordoñez-Casanova, E. (2015). Alternate model of Chladni figures for the circular homogenous thin plate case with open boundaries. Journal of Physics Conference Series, 582(1), 012022. https://doi.org/10.1088/1742-6596/582/1/012022
+
+Colwell, R. C. (1936). Chladni figures on square plates. Journal of the Franklin Institute, 221(5), 635-652. https://doi.org/10.1016/s0016-0032(36)91106-7
+
+Abramian, A., Protière, S., Lazarus, A., & Devauchelle, O. (2025). Chladni patterns explained by the space-dependent diffusion of bouncing grains. Physical Review Research, 7(3), L032001. https://doi.org/10.1103/physrevresearch.7.l032001
+
+Gillin, E. J. (2019). Seismology’s acoustic debt: Robert Mallet, Chladni’s figures, and the Victorian science of earthquakes. Sound Studies, 6(1), 65-82. https://doi.org/10.1080/20551940.2019.1678313
+
+Igea, F., & Cicirello, A. (2018). A vibro-acoustic quality control approach for the elastic properties characterisation of thin orthotropic plates. Journal of Physics Conference Series, 1106, 012031. https://doi.org/10.1088/1742-6596/1106/1/012031
+
+Rossing, T. D. (2005). Comment on “Chladni plates revisited,” by J. R. Comer, M. J. Shepard, P. N. Henriksen, and R. D. Ramsier [Am. J. Phys. 72 (10), 1345–1346 (2004)]. American Journal of Physics, 73(3), 283. https://doi.org/10.1119/1.1830502
+
+Davis, E. B. (1990). On the structural and acoustic design of guitar soundboards. ResearchWorks at the University of Washington (University of Washington).
+
+Waller, M. D. (1957). Interpreting Chladni Figures. American Journal of Physics, 25(3), 157-158. https://doi.org/10.1119/1.1934385
+
+Colwell, R. C., Stewart, J. K., & Arnett, H. D. (1940). Symmetrical Sand Figures on Circular Plates. The Journal of the Acoustical Society of America, 12(2), 260-265. https://doi.org/10.1121/1.1916100
+
+Colwell, R. C., Friend, A. W., & Stewart, J. K. (1938). The Vibrations of Symmetrical Plates and Membranes. The Journal of the Acoustical Society of America, 10(1), 68-73. https://doi.org/10.1121/1.1915958
+
+Wani, K. P., Khedkar, N. K., Jatti, V. S., & Khedkar, V. N. (2024). Chladni Plate and Chladni Patterns—A Research Review of Theory, Modelling, Simulation and Engineering Applications. Algorithms for intelligent systems, 569-588. https://doi.org/10.1007/978-981-97-0327-2_42
+
+Usadi, L. N., Yee, S. C., ElBidweihy, H., & Firebaugh, S. L. (2021). Manipulation of Microrobots Using Chladni Plates and Multimode Membrane Resonators. International Conference on Micromachines and Applications (ICMA), 39. https://doi.org/10.3390/micromachines2021-09593
+
+Latifi, K., Kopitca, A., & Zhou, Q. F. (2019). Rapid mode-switching for acoustic manipulation. International Conference on Manipulation, Automation and Robotics at Small Scales (MARSS). https://doi.org/10.1109/marss.2019.8860952
+
+Ковтун, І. І., Boiko, J., & Петращук, С. А. (2018). Identification of Natural Frequency and form of Oscillation for Electronic Packages Subjected to Vibration. IEEE International Conference on Electronics and Nanotechnology (ELNANO), 621-626. https://doi.org/10.1109/elnano.2018.8477492
+
+Russell, D. A. (2017). Vibroacoustic analysis of table tennis rackets and balls: The acoustics of ping pong. The Journal of the Acoustical Society of America, 141(5_Supplement), 3979. https://doi.org/10.1121/1.4989082
+
+Bucur, V. (2016). Measuring Vibration Modes of Violins’ and Other Instruments’ Plates. Springer eBooks, 133-173. https://doi.org/10.1007/978-3-319-32080-9_4
+
+Strutt, J. W. (2009). On the Circulation of Air observed in Kundt's Tubes, and on some Allied Acoustical Problems. Cambridge University Press eBooks, 239-257. https://doi.org/10.1017/cbo9780511703973.031
+
+Gerner, H. J. V. (2009). Newton vs Stokes : competing forces in granular matter. https://doi.org/10.3990/1.9789036528009
+
+Sato, J., Hutchings, I. M., & Woodhouse, J. (2007). Determination of the Dynamic Elastic Properties of Paper and Paperboard from the Low-frequency Vibration Modes of Rectangular Plates. Cambridge University Engineering Department Publications Database, 61(4), 15-22.
+
+Malagon, S. A. (2015). Chladni Figures through Vibrating Plates. Scholarship - Claremont (Claremont Colleges).
+
+Waller, M. D. (1937). The production of chladni figures by means of solid carbon dioxide. Part 1: bars and other metal bodies. Proceedings of the Physical Society, 49(5), 522-531. https://doi.org/10.1088/0959-5309/49/5/308
+
+Waller, M. D. (1950). New Method of Forming Powder Striations. Nature, 166(4231), 961-962. https://doi.org/10.1038/166961b0
+
+Waltz, S. (1975). Seeing Sound. UNI ScholarWorks (University of Northern Iowa).
+
+Wheatstone, C. (1837). On the figures obtained by strewing sand on vibrating surfaces, commonly called acoustic figures. Abstracts of the Papers Printed in the Philosophical Transactions of the Royal Society of London, 180-181. https://doi.org/10.1098/rspl.1830.0101
+
+Brčić, P. (2020). Simulacija i mjerenje oblika Chladnijevih figura.
+
+Beléndez, A., Álvarez, M. L., Beléndez, T., Bleda, S., Bagatín, A. C., Doménech, A. D., et al. (2010). Ondas estacionarias en una placa cuadrada: Figuras de Chladni.
+
+Arango, J., Escobar, L., & Reyes, C. (2012). Figuras de Chladni en tambores. Lecturas matemáticas, 33(1), 5-18.
+
+Krysenko, P., Zoziuk, M. O., Yurikov, O. I., Koroliuk, D., & Yakymenko, Y. (2021). Chladni Figures Simulation on a Rectangular Plate. Microsystems Electronics and Acoustics, 26(3), 241698-1-241698-6. https://doi.org/10.20535/2523-4455.mea.241698
+
+Colwell, R. C., & Hill, L. R. (1937). The Magnetostrictive Oscillation of Quartz Plates. Journal of Applied Physics, 8(1), 68-70. https://doi.org/10.1063/1.1710238
+
+Cortel, A. (2021). Nodes and Antinodes in Two-Color Chladni Figures. The Physics Teacher, 59(6), 462-463. https://doi.org/10.1119/10.0006129
+
+Colwell, R. C. (1932). Higher Vibrations of Chladni Plates. Nature, 130(3288), 701. https://doi.org/10.1038/130701b0
+
+Wood, A. (1962). Vibrations in Two-Dimensional Systems. Nature, 193(4822), 1218-1219. https://doi.org/10.1038/1931218b0
+
+Kopitca, A. (2020). Autonomous formation of user-specified patterns on a Chladni plate.
+
+Suciu, B., & Karimine, S. (2024). Visualization of Chladni Patterns at Low-Frequency Resonant and Non-Resonant Flexural Modes of Vibration. European Journal of Engineering and Technology Research, 9(3), 25-32. https://doi.org/10.24018/ejeng.2024.9.3.3165
+
+Colwell, R. C., & Bryant, E. (1934). The magnetostrictive oscillation of chladni plates. Journal of the Franklin Institute, 218(6), 739-748. https://doi.org/10.1016/s0016-0032(34)90316-1
+
+Colwell, R. C. (1933). XXX.The vibrations of a chladni plate. The London Edinburgh and Dublin Philosophical Magazine and Journal of Science, 15(97), 317-324. https://doi.org/10.1080/14786443309462187
+
+Yizhong, F., Wang, G., Han, S. Z., Xintu, C., Deju, L., & Raohui, F. (2015). THE RESEARCH OF 2-DIMENSIONAL STANDINGWAVES ON ANNULAR PLATE. 力学学报, 47(4), 664-671. https://doi.org/10.6052/0459-1879-15-023
+
+Suciu, B., Karimine, S., Yamazumi, N., & Mitsuishi, Y. (2025). On the Wavelength and Frequency of the Actual Chladni Patterns Visualized on Square Plates. European Journal of Engineering and Technology Research, 10(1), 1-14. https://doi.org/10.24018/ejeng.2025.10.1.3217
+
+Yi-zhon, F. (2015). Research for two-dimensional standing waves on circular plate. College Physics.
+
+Coughlin, A. M. (2000). Patterns in the Sand: Mathematical Exploration of Chladni Patterns. Journal of Mathematics and Science: Collaborative Explorations, 3(1), 131-146. https://doi.org/10.25891/yzdp-ns05
+
+Cheyney, J. S. (1868). On an easy and very effective mode of showing the vibrations in Chladni plates, etc., to a large class, by the use of a calcium or electric lantern. American Journal of Science, s2-46(137), 243-244. https://doi.org/10.2475/ajs.s2-46.137.243
+
+Noack, K. (1905). Aufgaben über den Schall. Springer eBooks, 35-43. https://doi.org/10.1007/978-3-662-36665-3_3
+
+Tomlinson, C. (1885). I. Note on an experiment by Chladni. Proceedings of the Royal Society of London, 38(235-238), 247-250. https://doi.org/10.1098/rspl.1884.0094
+
+Howard, R. D. (1997). Student Work Section. Journal of Mathematics and Science: Collaborative Explorations, 1(1), 131. https://doi.org/10.25891/fajv-a108
+
+Yi-zhon, F. (2014). Research of 2-dimensional standing waves in square plate. Physics Experimentation.
+
+Ikushima, H., & Ohji, K. (1974). Observation of Chladni Figures in Piezoelectric Ceramic Plates of Rectangular Form. Japanese Journal of Applied Physics, 13(1), 28-33. https://doi.org/10.1143/jjap.13.28
+
+Colwell, R. C. (1933). Diagonal symmetry in chladni plates. Journal of the Franklin Institute, 215(2), 169-177. https://doi.org/10.1016/s0016-0032(33)91235-1
+
+Noack, K. (1911). Aufgaben über den Schall. Springer eBooks, 37-45. https://doi.org/10.1007/978-3-642-92060-8_3
+
+C. (1879). Vibratory forms of circular plates. Journal of the Franklin Institute, 108(5), 351. https://doi.org/10.1016/0016-0032(79)90334-x
+
+Журавлев, О. А., Комаров, С. Ю., & Molevich, N. E. (2003). Исследования процесса изменения фигур Хладни на колеблющейся мембране с тонким слоем жидкости. Известия Самарского научного центра Российской академии наук, 5(2).
+
+Santos, R. S. D., Filho, P. S. D. C., & Rocha, Z. D. F. D. C. (2017). Descobertas sobre a teoria do som: a história dos padrões de Chladni e sua contribuição para o campo da acústica. Revista Brasileira de Ensino de Física, 40(2). https://doi.org/10.1590/1806-9126-rbef-2017-0248
+
+Isakson, M. J. (2010). Chlandi pattern demonstration. The Journal of the Acoustical Society of America, 127(3_Supplement), 1910. https://doi.org/10.1121/1.3384831
+
+Neres, T. S., Souza, E., & Santa-Helena, E. L. D. (2024). Estudo dos padrões estacionários de Chladni. Revista Brasileira de Ensino de Física, 46, e20230354. https://doi.org/10.1590/1806-9126-rbef-2023-0354
+
+Bourke, S., & Behringer, E. R. (2011). Excitation and Characterization of Chladni Plate Patterns. Bulletin of the American Physical Society.
+
+Hastings, R. B. (1979). Chladni Figures: Unusual Experiments in Sound. Science Activities, 16(3), 9-12. https://doi.org/10.1080/00368121.1979.10118643
+
+Hansen, U. J. (2014). Comparison of experimental and theoretical mode studies on a square plate. The Journal of the Acoustical Society of America, 135(4_Supplement), 2251. https://doi.org/10.1121/1.4877374
+
+MacIsaac, D. (2009). Acoustics Collection — Chladni Plates, Standing Waves by Anthony Mangiacapre. The Physics Teacher, 47(5), 318. https://doi.org/10.1119/1.3116854
+
+Greshilov, A. G., & Sukhinin, S. V. (2017). Chladni figures of a circular plate floating in the bounded and unbounded water basins with the cantilevered central support. Journal of Applied and Industrial Mathematics, 11(1), 49-57. https://doi.org/10.1134/s1990478917010069
+
+Zhu, X., & Hu, J. (2012). Experimental investigation of characteristics of Chladni effect. Symposium on Piezoelectricity, Acoustic Waves and Device Applications, 65-68. https://doi.org/10.1109/spawda.2012.6464037
+
+Hansen, U. J. (2009). Two-dimensional normal modes: Experiment and finite element analysis. The Journal of the Acoustical Society of America, 125(4_Supplement), 2626. https://doi.org/10.1121/1.4808760
+
+Morrison, A. C., & Rossing, T. D. (2009). Chladni patterns to holograms: Apparatus for modal analysis of vibrating plates. The Journal of the Acoustical Society of America, 126(4_Supplement), 2294. https://doi.org/10.1121/1.3249402
+

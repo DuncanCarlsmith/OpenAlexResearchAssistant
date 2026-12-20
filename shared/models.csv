@@ -1,0 +1,8 @@
+provider,model,note
+anthropic,claude-haiku-5-5,Model of the shipped Chladni example. Listed by Anthropic on 20 December 2026.
+anthropic,claude-sonnet-5-5,Listed by Anthropic on 20 December 2026.
+anthropic,claude-opus-5-5,Listed by Anthropic on 20 December 2026.
+openai,gpt-6-luna,Listed by OpenAI on 20 December 2026. Not tried with this package.
+openai,gpt-6.1-terra,Listed by OpenAI on 20 December 2026. Not tried with this package.
+openai,gpt-6.2-sol,Listed by OpenAI on 20 December 2026. Not tried with this package.
+openai,gpt-6.3-astra,Listed by OpenAI on 20 December 2026. Not tried with this package.
