@@ -1,70 +1,136 @@
 OpenAlexResearchAssistant Python test results
-Date: 2026-12-20 14:55 CST
+Date: 2026-12-20 17:19 CST
 Python: 3.10.9
-Tests run: 58
+Tests run: 62
 Failures: 0
 Errors: 0
 
-test_cache_file_name_is_the_sha256_digest (test_analyze.Analyze) ... ok
-test_cache_file_name_of_one_screening_request (test_analyze.Analyze) ... ok
-test_cached_replies_need_no_key (test_analyze.Analyze) ... ok
-test_cut_off_reply_is_reported_and_not_cached (test_analyze.Analyze) ... ok
-test_extract_checks_quotes (test_analyze.Analyze) ... ok
-test_extract_uses_the_score_limit (test_analyze.Analyze) ... ok
-test_input_errors (test_analyze.Analyze) ... ok
-test_key_from_the_environment (test_analyze.Analyze) ... ok
-test_long_abstract_is_cut_at_a_word_and_marked (test_analyze.Analyze) ... ok
-test_min_score_without_matching_records (test_analyze.Analyze) ... ok
-test_openai_compatible_provider (test_analyze.Analyze) ... ok
-test_request_errors (test_analyze.Analyze) ... ok
-test_screen_in_batches (test_analyze.Analyze) ... ok
-test_screen_scores_and_file (test_analyze.Analyze) ... ok
-test_second_run_is_answered_from_the_cache (test_analyze.Analyze) ... ok
-test_synthesis_agrees_with_the_reference (test_analyze.Analyze) ... ok
-test_synthesis_has_its_own_token_limit (test_analyze.Analyze) ... ok
-test_replay_sends_no_request_and_gives_the_shipped_overview (test_example.Example) ... ok
-test_a_key_in_the_environment_is_found_and_is_not_returned (test_keys.Keys) ... ok
-test_an_absent_key_is_reported_as_not_found (test_keys.Keys) ... ok
-test_the_default_names_are_the_three_of_the_package (test_keys.Keys) ... ok
-test_the_example_settings_agree_with_the_example_files (test_keys.Keys) ... ok
-test_the_model_list_has_the_model_of_the_example (test_keys.Keys) ... ok
-test_both_modes_give_one_set_without_duplicates (test_live.Live) ... ok
-test_narrower_fields_match_fewer_works (test_live.Live) ... ok
-test_semantic_search_with_default_size_and_years (test_live.Live) ... ok
-test_defaults_agree_with_the_shared_reference (test_parameters.Parameters) ... ok
-test_defaults_are_valid (test_parameters.Parameters) ... ok
-test_defaults_have_the_table_values (test_parameters.Parameters) ... ok
-test_table_has_eight_columns_and_unique_paths (test_parameters.Parameters) ... ok
-test_text_in_place_of_number_is_rejected (test_parameters.Parameters) ... ok
-test_unknown_and_missing_parameters_are_rejected (test_parameters.Parameters) ... ok
-test_unknown_option_is_rejected (test_parameters.Parameters) ... ok
-test_value_outside_range_is_rejected (test_parameters.Parameters) ... ok
-test_missing_file (test_report.Report) ... ok
-test_sample_agrees_with_the_reference (test_report.Report) ... ok
-test_synthesis_agrees_with_the_reference (test_report.Report) ... ok
-test_text_is_escaped_and_unsafe_links_are_dropped (test_report.Report) ... ok
-test_title_and_output (test_report.Report) ... ok
-test_author_search_resolves_the_name (test_search.Search) ... ok
-test_both_modes_are_merged (test_search.Search) ... ok
-test_export_files_agree_with_the_reference (test_search.Search) ... ok
-test_fields_choose_the_search_parameter (test_search.Search) ... ok
-test_filter (test_search.Search) ... ok
-test_input_errors (test_search.Search) ... ok
-test_max_results_truncates (test_search.Search) ... ok
-test_metrics_agree_with_hand_calculation (test_search.Search) ... ok
-test_page_is_no_larger_than_the_number_wanted (test_search.Search) ... ok
-test_paging_collects_all_records (test_search.Search) ... ok
-test_record_fields (test_search.Search) ... ok
-test_refused_request_and_key_removal (test_search.Search) ... ok
-test_request_is_repeated_after_status_429 (test_search.Search) ... ok
-test_select_list_is_dropped_after_status_400 (test_search.Search) ... ok
-test_semantic_search_applies_the_citation_limit_itself (test_search.Search) ... ok
-test_semantic_search_sends_one_request (test_search.Search) ... ok
-test_several_queries_are_merged (test_search.Search) ... ok
-test_snowball_adds_references_and_citing_works (test_search.Search) ... ok
-test_topic_search_has_no_indices (test_search.Search) ... ok
+test_cache_file_name_is_the_sha256_digest (test_analyze.Analyze)
+Test: cache file name is the sha256 digest. ... ok
+test_cache_file_name_of_one_screening_request (test_analyze.Analyze)
+Test: cache file name of one screening request. ... ok
+test_cached_replies_need_no_key (test_analyze.Analyze)
+Test: cached replies need no key. ... ok
+test_cut_off_reply_is_reported_and_not_cached (test_analyze.Analyze)
+Test: cut off reply is reported and not cached. ... ok
+test_extract_checks_quotes (test_analyze.Analyze)
+Test: extract checks quotes. ... ok
+test_extract_uses_the_score_limit (test_analyze.Analyze)
+Test: extract uses the score limit. ... ok
+test_input_errors (test_analyze.Analyze)
+Test: input errors. ... ok
+test_key_from_the_environment (test_analyze.Analyze)
+Test: key from the environment. ... ok
+test_long_abstract_is_cut_at_a_word_and_marked (test_analyze.Analyze)
+Test: long abstract is cut at a word and marked. ... ok
+test_min_score_without_matching_records (test_analyze.Analyze)
+Test: min score without matching records. ... ok
+test_openai_compatible_provider (test_analyze.Analyze)
+Test: openai compatible provider. ... ok
+test_request_errors (test_analyze.Analyze)
+Test: request errors. ... ok
+test_screen_in_batches (test_analyze.Analyze)
+Test: screen in batches. ... ok
+test_screen_scores_and_file (test_analyze.Analyze)
+Test: screen scores and file. ... ok
+test_second_run_is_answered_from_the_cache (test_analyze.Analyze)
+Test: second run is answered from the cache. ... ok
+test_synthesis_agrees_with_the_reference (test_analyze.Analyze)
+Test: synthesis agrees with the reference. ... ok
+test_synthesis_has_its_own_token_limit (test_analyze.Analyze)
+Test: synthesis has its own token limit. ... ok
+test_replay_sends_no_request_and_gives_the_shipped_overview (test_example.Example)
+Test: replay sends no request and gives the shipped overview. ... ok
+test_a_key_in_the_environment_is_found_and_is_not_returned (test_keys.Keys)
+Test: a key in the environment is found and is not returned. ... ok
+test_a_key_with_a_wrong_character_is_refused_and_not_shown (test_keys.Keys)
+Test: a key with a wrong character is refused and not shown. ... ok
+test_a_name_and_curly_quotes_around_a_key_are_removed (test_keys.Keys)
+Test: a name and curly quotes around a key are removed. ... ok
+test_an_absent_key_is_reported_as_not_found (test_keys.Keys)
+Test: an absent key is reported as not found. ... ok
+test_the_default_names_are_the_three_of_the_package (test_keys.Keys)
+Test: the default names are the three of the package. ... ok
+test_the_example_settings_agree_with_the_example_files (test_keys.Keys)
+Test: the example settings agree with the example files. ... ok
+test_the_model_list_has_the_model_of_the_example (test_keys.Keys)
+Test: the model list has the model of the example. ... ok
+test_both_modes_give_one_set_without_duplicates (test_live.Live)
+Test: both modes give one set without duplicates. ... ok
+test_narrower_fields_match_fewer_works (test_live.Live)
+Test: narrower fields match fewer works. ... ok
+test_semantic_search_with_default_size_and_years (test_live.Live)
+Test: semantic search with default size and years. ... ok
+test_defaults_agree_with_the_shared_reference (test_parameters.Parameters)
+Test: defaults agree with the shared reference. ... ok
+test_defaults_are_valid (test_parameters.Parameters)
+Test: defaults are valid. ... ok
+test_defaults_have_the_table_values (test_parameters.Parameters)
+Test: defaults have the table values. ... ok
+test_table_has_eight_columns_and_unique_paths (test_parameters.Parameters)
+Test: table has eight columns and unique paths. ... ok
+test_text_in_place_of_number_is_rejected (test_parameters.Parameters)
+Test: text in place of number is rejected. ... ok
+test_unknown_and_missing_parameters_are_rejected (test_parameters.Parameters)
+Test: unknown and missing parameters are rejected. ... ok
+test_unknown_option_is_rejected (test_parameters.Parameters)
+Test: unknown option is rejected. ... ok
+test_value_outside_range_is_rejected (test_parameters.Parameters)
+Test: value outside range is rejected. ... ok
+test_missing_file (test_report.Report)
+Test: missing file. ... ok
+test_sample_agrees_with_the_reference (test_report.Report)
+Test: sample agrees with the reference. ... ok
+test_synthesis_agrees_with_the_reference (test_report.Report)
+Test: synthesis agrees with the reference. ... ok
+test_text_is_escaped_and_unsafe_links_are_dropped (test_report.Report)
+Test: text is escaped and unsafe links are dropped. ... ok
+test_title_and_output (test_report.Report)
+Test: title and output. ... ok
+test_a_replay_writes_the_summary_and_sends_no_request (test_run_search.RunSearch)
+Test: a replay writes the summary and sends no request. ... ok
+test_a_search_text_without_a_topic_is_refused (test_run_search.RunSearch)
+Test: a search text without a topic is refused. ... ok
+test_author_search_resolves_the_name (test_search.Search)
+Test: author search resolves the name. ... ok
+test_both_modes_are_merged (test_search.Search)
+Test: both modes are merged. ... ok
+test_export_files_agree_with_the_reference (test_search.Search)
+Test: export files agree with the reference. ... ok
+test_fields_choose_the_search_parameter (test_search.Search)
+Test: fields choose the search parameter. ... ok
+test_filter (test_search.Search)
+Test: filter. ... ok
+test_input_errors (test_search.Search)
+Test: input errors. ... ok
+test_max_results_truncates (test_search.Search)
+Test: max results truncates. ... ok
+test_metrics_agree_with_hand_calculation (test_search.Search)
+Test: metrics agree with hand calculation. ... ok
+test_page_is_no_larger_than_the_number_wanted (test_search.Search)
+Test: page is no larger than the number wanted. ... ok
+test_paging_collects_all_records (test_search.Search)
+Test: paging collects all records. ... ok
+test_record_fields (test_search.Search)
+Test: record fields. ... ok
+test_refused_request_and_key_removal (test_search.Search)
+Test: refused request and key removal. ... ok
+test_request_is_repeated_after_status_429 (test_search.Search)
+Test: request is repeated after status 429. ... ok
+test_select_list_is_dropped_after_status_400 (test_search.Search)
+Test: select list is dropped after status 400. ... ok
+test_semantic_search_applies_the_citation_limit_itself (test_search.Search)
+Test: semantic search applies the citation limit itself. ... ok
+test_semantic_search_sends_one_request (test_search.Search)
+Test: semantic search sends one request. ... ok
+test_several_queries_are_merged (test_search.Search)
+Test: several queries are merged. ... ok
+test_snowball_adds_references_and_citing_works (test_search.Search)
+Test: snowball adds references and citing works. ... ok
+test_topic_search_has_no_indices (test_search.Search)
+Test: topic search has no indices. ... ok
 
 ----------------------------------------------------------------------
-Ran 58 tests in 6.905s
+Ran 62 tests in 7.216s
 
 OK
